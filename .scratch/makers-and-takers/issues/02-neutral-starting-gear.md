@@ -23,3 +23,10 @@ From the [spec](../spec.md), section "Neutral marking":
 - The batch covers the new-game and pre-mod-save cases.
 
 ## Comments
+
+2026-12-02, built; not yet run in game (the orchestrator runs the batches after merging):
+
+- `GameComponent_ExistingGear` (`Source/GearOrigin/`) with saved flag `makersAndTakersExistingGearMarked`. `StartedNewGame` always runs the pass, because a new game calls `FinalizeInit` before `Scenario.PostGameStart`. `FinalizeInit` runs it only when the flag is unset, which happens on a save without the mod: `FillComponents` builds the component fresh. The mark rule `ExistingGear.MarkFor` (`Source/Model/`) turns unmarked into neutral and keeps ours. It has xunit tests, 32/32 pass.
+- Scope of "the colony's gear": everything on player home maps, found recursively (drop-pod skyfallers included), except gear on or in other factions' pawns and their corpses (visitors, traders, raiders, prisoners) and passing trade ships' stock. Gear worn or carried by player pawns anywhere is also included (`PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_OfPlayerFaction`). Change `IsColonyHolder` if other factions' gear on the map should count too.
+- Both builds succeed and the translation check passed. No new player text.
+- Batches: `makers-newgame-gear` uses `NewGamePages`, so the real Crashlanded drop-pod start is tested. `makers-premod-save` uses the quickstart and has 3 segments. It simulates a save without the mod by clearing every colony gear mark (except one vest crafted as ours) and removing the component from `Current.Game.components` before the runner's reload. The load then takes the real pre-mod path. A second reload checks that loot gained after the first load stays outside.
