@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- The stat effect is in code (StatPart_GearOrigin); the defNames are read by BeliefCache. Mood comps are added by later tickets. -->
+
+  <PreceptDef>
+    <defName>GearOrigin_SelfMade_Loved</defName>
+    <issue>GearOrigin</issue>
+    <label>self-made: loved</label>
+    <description>Our own crafters' work is the pride of the colony. Weapons and apparel the colony made are clearly better for those who hold this belief, and gear made anywhere else is worse. Starting gear, relics and items no recipe can make are neither.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>40</displayOrderInIssue>
+    <displayOrderInImpact>100</displayOrderInImpact>
+    <requiredMemes>
+      <li>GearOrigin_SelfMade</li>
+    </requiredMemes>
+    <associatedMemes>
+      <li>GearOrigin_SelfMade</li>
+    </associatedMemes>
+    <conflictingMemes>
+      <li>GearOrigin_Gleaner</li>
+    </conflictingMemes>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>GearOrigin_Gleaner_Loved</defName>
+    <issue>GearOrigin</issue>
+    <label>gleaner: loved</label>
+    <description>Gear made by others carries their skill and their luck. Weapons and apparel made outside the colony are clearly better for those who hold this belief, and gear the colony made is worse. Starting gear, relics and items no recipe can make are neither.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>30</displayOrderInIssue>
+    <displayOrderInImpact>100</displayOrderInImpact>
+    <requiredMemes>
+      <li>GearOrigin_Gleaner</li>
+    </requiredMemes>
+    <associatedMemes>
+      <li>GearOrigin_Gleaner</li>
+    </associatedMemes>
+    <conflictingMemes>
+      <li>GearOrigin_SelfMade</li>
+    </conflictingMemes>
+  </PreceptDef>
+
+</Defs>

@@ -22,3 +22,5 @@ From the [spec](../spec.md), section "Precepts and memes":
 - The batch covers the loved stat values.
 
 ## Comments
+
+Built (not yet run in game). Defs: `Defs/MemeDefs/GearOrigin_Memes.xml` (GearOrigin_SelfMade, GearOrigin_Gleaner; vanilla placeholder icons, shared exclusion tag `GearOriginSide`, `requireOne` their loved precept, minimal naming and myth rules), `Defs/PreceptDefs/GearOrigin_Loved.xml` (requiredMemes, associatedMemes, conflictingMemes). The liked precepts gained `conflictingMemes` for the other side. Loved values come from `Judging` (+15% / -10%). Batch `makers-loved` (`DevTests/LovedLevelsBatch.cs`) checks def wiring, the ideoligion's `foundation.CanAdd` and `PreceptIsRequired` under each meme, and the stat values for crafted and loot vests and a rifle under both loved precepts. Both builds, translation check and 28 xunit tests pass; DevTests compile. Ticket 04/05 can add PreceptComps to the loved precepts.
