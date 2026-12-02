@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Makers and Takers</name>
+  <author>KyleMHB</author>
+  <packageId>kylemhb.makersandtakers</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>0.1.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>ludeon.rimworld.ideology</packageId>
+      <displayName>Ideology</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>ludeon.rimworld.ideology</li>
+  </loadAfter>
+  <description>Two Ideology memes about where your gear came from.
+
+Self-made colonies believe their own crafters' work is better: weapons and apparel the colony made get a bonus to the stats quality affects, and gear from anywhere else gets a penalty. Gleaner colonies believe the opposite and prefer loot, trade goods and quest rewards. A Gear origin precept sets how strongly the ideoligion cares, and at its strongest level pawns gain or lose mood for each item they wear or wield.
+
+Starting gear, relics and items no recipe can make fit either belief. Pawns prefer gear that fits, apparel policies can filter by who made an item, and every bonus, penalty and mood value is a mod setting.
+
+Requires Ideology and Harmony.</description>
+</ModMetaData>

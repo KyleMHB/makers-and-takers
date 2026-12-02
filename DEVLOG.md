@@ -1,0 +1,10 @@
+# Makers and Takers Devlog
+
+<!-- Agent read route: read the newest entries; find others by searching `^## ` headings or `Post: not drafted`. -->
+
+## 2026-12-02: Makers and Takers is designed
+
+- Kind: announcement
+- What changed: Two Ideology memes, Self-made and Gleaner, and a Gear origin precept that make colony-made or outside gear better. Nothing is built yet.
+- Asset: `specs/assets/makers-and-takers/1-gear-origin.png` in `KyleMHB/mod-ideas`
+- Post: drafted (`specs/assets/makers-and-takers/post.md` in `KyleMHB/mod-ideas`)
