@@ -69,6 +69,12 @@ public static class Judging
     public static int OffSideStage(int offSideItems) =>
         offSideItems < 0 ? 0 : offSideItems > MaxOffSideStage ? MaxOffSideStage : offSideItems;
 
+    /// <summary>Whether the all-fit mood bonus applies: at least one judged item and none off-side. Neutral items fit.</summary>
+    public static bool AllFit(int items, int offSideItems) => items > 0 && offSideItems == 0;
+
+    /// <summary>The off-side thought's mood at a stage (1 to 5): the per-item value times the stage.</summary>
+    public static float OffSideMood(int stage, OriginSettings settings) => settings.offSideMoodPerItem * stage;
+
     public static Judgement Judge(Origin origin, Belief belief, OriginSettings settings)
     {
         if (belief == Belief.None) return new Judgement(Fit.NoBelief, 1f, false);

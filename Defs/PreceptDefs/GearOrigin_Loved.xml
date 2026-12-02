@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- The stat effect is in code (StatPart_GearOrigin); the defNames are read by BeliefCache. Mood comps are added by later tickets. -->
+  <!-- The stat effect is in code (StatPart_GearOrigin); the defNames are read by BeliefCache. Mood comps: ticket 04 (GearOrigin_Thoughts.xml). -->
 
   <PreceptDef>
     <defName>GearOrigin_SelfMade_Loved</defName>
@@ -21,6 +21,15 @@
       <li>GearOrigin_Gleaner</li>
     </conflictingMemes>
     <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>GearOrigin_SelfMade_OffSide</thought>
+        <description>Off-side gear</description>
+        <tooltipShowMoodRange>true</tooltipShowMoodRange>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>GearOrigin_SelfMade_AllFit</thought>
+        <description>All gear fits</description>
+      </li>
       <li Class="PreceptComp_KnowsMemoryThought">
         <eventDef>GearOrigin_SoldOurWork</eventDef>
         <thought>GearOrigin_KnowSoldOurWork</thought>
@@ -46,6 +55,15 @@
       <li>GearOrigin_SelfMade</li>
     </conflictingMemes>
     <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>GearOrigin_Gleaner_OffSide</thought>
+        <description>Off-side gear</description>
+        <tooltipShowMoodRange>true</tooltipShowMoodRange>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>GearOrigin_Gleaner_AllFit</thought>
+        <description>All gear fits</description>
+      </li>
       <li Class="PreceptComp_SelfTookMemoryThought">
         <eventDef>GearOrigin_TookSpoils</eventDef>
         <thought>GearOrigin_TookSpoils</thought>

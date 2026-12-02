@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Shown in the apparel policy dialog like the biocoded filters. Disallowing "from outside the colony" keeps neutral gear
+       (starting gear, relics, items no recipe makes) and removes everything else that wasn't crafted here. -->
+
+  <SpecialThingFilterDef>
+    <defName>MakersAndTakers_AllowColonyMadeApparel</defName>
+    <label>allow colony-made</label>
+    <description>Allow apparel the colony crafted. Starting gear, relics and items no recipe can make are neither colony-made nor from outside.</description>
+    <parentCategory>Apparel</parentCategory>
+    <allowedByDefault>true</allowedByDefault>
+    <saveKey>makersAndTakersAllowColonyMade</saveKey>
+    <workerClass>MakersAndTakers.GearOrigin.SpecialThingFilterWorker_ColonyMade</workerClass>
+  </SpecialThingFilterDef>
+
+  <SpecialThingFilterDef>
+    <defName>MakersAndTakers_AllowFromOutsideApparel</defName>
+    <label>allow from outside the colony</label>
+    <description>Allow apparel made anywhere but the colony: looted, bought or given. Starting gear, relics and items no recipe can make are not counted as from outside.</description>
+    <parentCategory>Apparel</parentCategory>
+    <allowedByDefault>true</allowedByDefault>
+    <saveKey>makersAndTakersAllowFromOutside</saveKey>
+    <workerClass>MakersAndTakers.GearOrigin.SpecialThingFilterWorker_FromOutside</workerClass>
+  </SpecialThingFilterDef>
+
+</Defs>
