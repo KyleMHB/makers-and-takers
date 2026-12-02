@@ -107,7 +107,7 @@ public sealed class GearMoodBatch : MakersBatch
             var t = active[OffSideSelf];
             c.Step(t.CurStageIndex == 1, "the thought is at stage 2");
             c.Step(Near(t.MoodOffset(), -4f), "the mood is -4");
-            c.Step(two.Any(i => t.LabelCap.ToString().Contains(i.def.label)), "the label names one of the two items");
+            c.Step(two.Any(i => t.LabelCap.ToString().IndexOf(i.def.label, System.StringComparison.OrdinalIgnoreCase) >= 0), "the label names one of the two items");
             c.Step(!active.ContainsKey(AllFitSelf), "no all-fit thought");
             c.Conclude();
         }
@@ -116,7 +116,13 @@ public sealed class GearMoodBatch : MakersBatch
         c = ctx.Begin(SixOffSide);
         c.Subject(believer);
         Strip(ctx, believer);
-        Wear(believer, LootItems(ctx, 5, true));
+        // Candidates that may share slots: wear them in turn and keep going until five stay on.
+        foreach (var def in new[] { "Apparel_FlakVest", "Apparel_FlakPants", "Apparel_SimpleHelmet", "Apparel_BasicShirt", "Apparel_Pants", "Apparel_Duster", "Apparel_CowboyHat", "Apparel_Parka" })
+        {
+            if (believer.apparel.WornApparel.Count >= 5) break;
+            Equip(believer, Loot(ctx, def));
+        }
+        Equip(believer, Loot(ctx, "Gun_AssaultRifle"));
         active = Active(believer);
         c.Observe("thoughts", Describe(active)).Observe("wornApparel", believer.apparel.WornApparel.Count).Observe("weapon", believer.equipment.Primary?.def.defName ?? "none");
         if (Kit.Require(ctx, SixOffSide, (believer.apparel.WornApparel.Count + (believer.equipment.Primary != null ? 1 : 0) == 6, "the pawn wears five apparel and wields a rifle"),
