@@ -22,3 +22,12 @@ From the [spec](../spec.md), sections "Apparel choice" and "Policy filters", and
 - The batch covers the score offset and both filters.
 
 ## Comments
+
+2026-12-02, built (not yet run in game; 1.6 compile-checked only):
+
+- Offsets (in `OriginSettings.Apparel.cs`, ticket 07 makes them settings): liked 0.3, loved 0.5; positive for fitting, negative for off-side, zero for neutral or no precept. Vanilla scores run about 0.1 to 3 and a quality step moves them a few hundredths. The pure rule is `ApparelChoice.ScoreOffset`, covered by 12 xunit cases (40 total pass).
+- Deviation from the spec: `CompGetSpecialApparelScoreOffset()` takes no pawn, so a Harmony prefix/finalizer on `JobGiver_OptimizeApparel.ApparelScoreRaw` sets `CompGearOrigin.scoringPawn` for the duration of the score. Outside it the offset is zero.
+- Filters: `Defs/SpecialThingFilterDefs/GearOrigin_Filters.xml`, workers in `GearChoice.cs`. Colony-made matches ours; from-outside matches outside only. Neither can match a def no recipe makes.
+- Inspect line: `CompInspectStringExtra` on the comp, only when nobody wears or wields the item. Key `MakersAndTakers_InspectOrigin`.
+- Batch `makers-choosing` (`DevTests/ChoosingGearBatch.cs`, run order 60): scores via `ApparelScoreRaw`, `ThingFilter.Allows`, `GetInspectString`.
+- Builds 1.7 and 1.6 pass with the translation check; DevTests project compiles.

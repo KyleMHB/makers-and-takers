@@ -14,7 +14,7 @@ public class CompProperties_GearOrigin : CompProperties
 }
 
 /// <summary>Records whether the player's colony made an item. One saved value; an unmarked item writes nothing.</summary>
-public class CompGearOrigin : ThingComp
+public partial class CompGearOrigin : ThingComp
 {
     // The save key is permanent: every save with the mod holds it.
     private const string SaveKey = "makersAndTakersOrigin";
