@@ -93,10 +93,18 @@ public sealed class EventMemoriesBatch : MakersBatch
         return pawn;
     }
 
+    private static string Diag = "";
+
     private static IEnumerable<Wait> RunStrip(Pawn stripper, Thing target)
     {
-        stripper.jobs.StartJob(JobMaker.MakeJob(JobDefOf.Strip, target), JobCondition.InterruptForced);
-        yield return Wait.Until(() => !((IStrippable)target).AnythingToStrip(), 1200);
+        // The corpse arrives forbidden in the test colony; the game refuses to strip forbidden things.
+        target.SetForbidden(false, false);
+        var job = JobMaker.MakeJob(JobDefOf.Strip, target);
+        stripper.jobs.StartJob(job, JobCondition.InterruptForced);
+        var wait = Wait.Until(() => !((IStrippable)target).AnythingToStrip(), 1200);
+        string started = $"job {stripper.CurJobDef?.defName}, forbidden {target.IsForbidden(stripper)}, spawned {target.Spawned}, reach {stripper.CanReach(target, PathEndMode.ClosestTouch, Danger.Deadly)}, canStrip {StrippableUtility.CanBeStrippedByColony(target)}";
+        yield return wait;
+        Diag = $"{started}; after: job {stripper.CurJobDef?.defName}, timedOut {wait.TimedOut}, anything {((IStrippable)target).AnythingToStrip()}, pos {stripper.Position} target {target.Position}";
         yield return Wait.Ticks(2);
     }
 
@@ -214,6 +222,7 @@ public sealed class EventMemoriesBatch : MakersBatch
         if (Kit.Require(ctx, SpoilsRaider, (corpse != null && corpse.Spawned, "the raider's corpse is spawned"), (((IStrippable)corpse).AnythingToStrip(), "the corpse has gear to strip")))
         {
             foreach (var w in RunStrip(believer, corpse)) yield return w;
+            c.Observe("strip", Diag);
             c.Step(!((IStrippable)corpse).AnythingToStrip(), "the strip job finished");
             c.Step(Count(believer, spoils) == 1, "the stripper has exactly one memory");
             var memory = believer.needs.mood.thoughts.memories.Memories.FirstOrDefault(m => m.def.defName == spoils);
@@ -252,6 +261,9 @@ public sealed class EventMemoriesBatch : MakersBatch
         c.Step(GearEvents.IsHostileSpoils(dressedRaider), "a dressed raider is spoils");
         c.Step(!GearEvents.IsHostileSpoils(colonist), "a colonist is never spoils");
         c.Conclude();
+        // Living hostile pirates make the colonists flee instead of stripping.
+        livingNaked.Destroy();
+        dressedRaider.Destroy();
 
         SetBelief(ctx, ideo, GleanerLiked);
         Forget(members, spoils);
@@ -263,6 +275,7 @@ public sealed class EventMemoriesBatch : MakersBatch
         if (Kit.Require(ctx, SpoilsLiked, (corpse != null && corpse.Spawned, "the raider's corpse is spawned"), (((IStrippable)corpse).AnythingToStrip(), "the corpse has gear to strip")))
         {
             foreach (var w in RunStrip(believer, corpse)) yield return w;
+            c.Observe("strip", Diag);
             c.Step(!((IStrippable)corpse).AnythingToStrip(), "the strip job finished");
             c.Step(members.All(m => Count(m, spoils) == 0), "Gleaner liked has no spoils memory");
             c.Conclude();

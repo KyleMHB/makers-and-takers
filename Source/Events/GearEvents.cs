@@ -11,7 +11,7 @@ using Verse.AI;
 namespace MakersAndTakers.Events;
 
 /// <summary>
-/// The two events the loved precepts remember (ticket 05). Vanilla records history events for selling organs and prisoners but
+/// The two events the loved precepts remember. Vanilla records history events for selling organs and prisoners but
 /// none for items or stripping, so both are recorded here and the precept comps in the defs turn them into memories.
 /// </summary>
 [StaticConstructorOnStartup]
@@ -22,7 +22,7 @@ public static class GearEvents
 
     static GearEvents() => ApplySettings(MakersAndTakersMod.Values);
 
-    /// <summary>Copies the mood values over the thought defs. The settings screen (ticket 07) calls this when a value changes.</summary>
+    /// <summary>Copies the mood values over the thought defs. The settings screen calls this when a value changes.</summary>
     public static void ApplySettings(OriginSettings values)
     {
         SetMood(KnowSoldOurWorkThought, values.soldOurWorkMemory);
