@@ -73,7 +73,15 @@ public sealed class EventMemoriesBatch : MakersBatch
 
     private static Pawn Raider(BatchContext ctx, Pawn near, bool dressed)
     {
-        var faction = Find.FactionManager.FirstFactionOfDef(FactionDefOf.Pirate) ?? throw new SetupException("no pirate faction");
+        // The quickstart may have no pirate faction; use any hostile one, else generate pirates.
+        var faction = Find.FactionManager.AllFactionsListForReading.FirstOrDefault(f => !f.IsPlayer && f.HostileTo(Faction.OfPlayer));
+        if (faction == null)
+        {
+            faction = FactionGenerator.NewGeneratedFaction(new FactionGeneratorParms(FactionDefOf.Pirate));
+            Find.FactionManager.Add(faction);
+            ctx.Setup($"Developer generated a pirate faction ({faction.Name}): the quickstart had no hostile faction");
+        }
+        if (!faction.HostileTo(Faction.OfPlayer)) throw new SetupException($"faction {faction.Name} is not hostile to the player");
         var pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(DefDatabase<PawnKindDef>.GetNamed("Pirate"), faction, forceGenerateNewPawn: true,
             canGeneratePawnRelations: false, mustBeCapableOfViolence: false, allowAddictions: false));
         pawn.equipment?.DestroyAllEquipment();
@@ -109,9 +117,10 @@ public sealed class EventMemoriesBatch : MakersBatch
         var gleanLoved = DefDatabase<PreceptDef>.GetNamed(GleanerLoved);
         c.Step(soldEvent != null && spoilsEvent != null, "both history event defs are loaded");
         c.Step(DefDatabase<ThoughtDef>.GetNamedSilentFail(sold) != null && DefDatabase<ThoughtDef>.GetNamedSilentFail(spoils) != null, "both thought defs are loaded");
+        // The game tells everyone but the doer that they know, so the negotiator needs the self-took comp for the same memory.
         c.Step(selfLoved.comps.OfType<PreceptComp_KnowsMemoryThought>().Any(k => k.eventDef == soldEvent && k.thought.defName == sold)
-               && !selfLoved.comps.OfType<PreceptComp_SelfTookMemoryThought>().Any(),
-            "Self-made loved remembers the sale, and takes no spoils comp");
+               && selfLoved.comps.OfType<PreceptComp_SelfTookMemoryThought>().Any(k => k.eventDef == soldEvent && k.thought.defName == sold),
+            "Self-made loved remembers the sale for the seller and for everyone else");
         c.Step(gleanLoved.comps.OfType<PreceptComp_SelfTookMemoryThought>().Any(k => k.eventDef == spoilsEvent && k.thought.defName == spoils)
                && !gleanLoved.comps.OfType<PreceptComp_KnowsMemoryThought>().Any(),
             "Gleaner loved remembers the spoils, and takes no sale comp");
