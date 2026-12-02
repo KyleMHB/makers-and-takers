@@ -20,6 +20,12 @@
     <conflictingMemes>
       <li>GearOrigin_Gleaner</li>
     </conflictingMemes>
+    <comps>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>GearOrigin_SoldOurWork</eventDef>
+        <thought>GearOrigin_KnowSoldOurWork</thought>
+      </li>
+    </comps>
   </PreceptDef>
 
   <PreceptDef>
@@ -39,6 +45,12 @@
     <conflictingMemes>
       <li>GearOrigin_SelfMade</li>
     </conflictingMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>GearOrigin_TookSpoils</eventDef>
+        <thought>GearOrigin_TookSpoils</thought>
+      </li>
+    </comps>
   </PreceptDef>
 
 </Defs>

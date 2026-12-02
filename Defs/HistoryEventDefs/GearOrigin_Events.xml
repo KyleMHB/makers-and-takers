@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Recorded in code (Source/Events). Neither is a vanilla event: vanilla records none for selling items or stripping. -->
+
+  <HistoryEventDef>
+    <defName>GearOrigin_SoldOurWork</defName>
+    <label>sold colony-made gear</label>
+  </HistoryEventDef>
+
+  <HistoryEventDef>
+    <defName>GearOrigin_TookSpoils</defName>
+    <label>took gear from an enemy</label>
+  </HistoryEventDef>
+
+</Defs>

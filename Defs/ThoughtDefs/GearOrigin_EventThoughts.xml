@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- The mood values are the spec defaults; EventThoughts copies the settings over them at startup. -->
+
+  <ThoughtDef>
+    <defName>GearOrigin_KnowSoldOurWork</defName>
+    <durationDays>4</durationDays>
+    <stackLimit>5</stackLimit>
+    <stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+    <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+    <stages>
+      <li>
+        <label>colony-made gear sold</label>
+        <description>We sold gear our own hands made. It was meant to be used, not traded away.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>GearOrigin_TookSpoils</defName>
+    <durationDays>4</durationDays>
+    <stackLimit>5</stackLimit>
+    <stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+    <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
+    <stages>
+      <li>
+        <label>took an enemy's gear</label>
+        <description>I stripped good gear off an enemy. Someone else's craft is mine to use now.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>
