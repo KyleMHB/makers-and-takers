@@ -304,7 +304,7 @@ public sealed class LikedLevelsBatch : MakersBatch
             int marked = int.Parse(ctx.Recall("marked"));
             f.Observe("save", save.Name).Observe("originKeys", keys).Expect("originKeys", marked);
             f.Step(keys == marked, $"the save holds the origin key {marked} times, once per marked item");
-            f.Step(!text.Contains("CompProperties_GearOrigin") && !Regex.IsMatch(text, "Class=\"MakersAndTakers"), "the save names no mod class");
+            f.Step(!text.Contains("CompProperties_GearOrigin") && !Regex.IsMatch(text, @"Class=""MakersAndTakers\.(?!GameComponent_ExistingGear"")"), "the save names no mod class besides the existing-gear game component");
             f.Conclude();
         }
     }
