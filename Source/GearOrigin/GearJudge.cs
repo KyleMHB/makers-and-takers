@@ -7,7 +7,7 @@ namespace MakersAndTakers.GearOrigin;
 /// <summary>Judges a real item for a real pawn: the game-side wrapper around <see cref="Judging"/>.</summary>
 public static class GearJudge
 {
-    public static readonly Judgement NotJudged = new Judgement(Fit.NoBelief, 1f, false);
+    public static readonly Judgement NotJudged = new Judgement(Fit.NoBelief, 1f, false, false);
 
     /// <summary>The pawn wearing or wielding an item, or null when nobody is.</summary>
     public static Pawn HolderOf(Thing thing) =>
@@ -26,13 +26,13 @@ public static class GearJudge
         origin = Origin.Neutral;
         belief = BeliefCache.Of(pawn);
         if (belief == Belief.None) return NotJudged;
-        var comp = (thing as ThingWithComps)?.GetComp<CompGearOrigin>();
-        if (comp == null)
+        var found = CompGearOrigin.Of(thing);
+        if (found == null)
         {
             belief = Belief.None;
             return NotJudged;
         }
-        origin = comp.Origin;
+        origin = found.Value;
         return Judging.Judge(origin, belief, MakersAndTakersMod.Values);
     }
 }

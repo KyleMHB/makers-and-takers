@@ -23,16 +23,29 @@ public partial class CompGearOrigin : ThingComp
 
     public CompProperties_GearOrigin Props => (CompProperties_GearOrigin)props;
 
+    // Whether the item is a relic, worked out on first use. A relic's source precept is set when the relic is generated and
+    // does not change, and StyleSourcePrecept goes through a comp lookup, which is too slow to repeat on every stat read.
+    // Not saved: it is recomputed after load.
+    private bool relicChecked;
+    private bool isRelic;
+
     public Origin Origin
     {
         get
         {
             bool craftable = Props.craftable;
             // The relic check only matters for craftable items, so an uncraftable one skips it.
-            bool relic = craftable && parent.StyleSourcePrecept is Precept_Relic;
-            return Judging.OriginOf(craftable, relic, mark);
+            if (craftable && !relicChecked)
+            {
+                isRelic = parent.StyleSourcePrecept is Precept_Relic;
+                relicChecked = true;
+            }
+            return Judging.OriginOf(craftable, isRelic, mark);
         }
     }
+
+    /// <summary>The item's origin, or null when it carries no origin comp (not a weapon or apparel).</summary>
+    public static Origin? Of(Thing thing) => (thing as ThingWithComps)?.GetComp<CompGearOrigin>()?.Origin;
 
     // Every bill product passes through here (GenRecipe.MakeRecipeProducts). Colony slaves and mechanoids carry the player's
     // faction, so their work counts as ours.

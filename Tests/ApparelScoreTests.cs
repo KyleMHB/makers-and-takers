@@ -27,4 +27,20 @@ public class ApparelScoreTests
 
         Assert.Equal(expected, ApparelChoice.ScoreOffset(judgement, belief, settings), 4);
     }
+
+    // A bonus or penalty of 0 makes the stat multiplier 1 for a decisive item, which must not read as neutral.
+    [Fact]
+    public void ZeroStatBonusStillMovesApparelScore()
+    {
+        var settings = new OriginSettings { likedBonus = 0f, likedPenalty = 0f };
+        var belief = Belief.SelfMadeLiked;
+
+        var fitting = Judging.Judge(Origin.Ours, belief, settings);
+        var offSide = Judging.Judge(Origin.Outside, belief, settings);
+        var neutral = Judging.Judge(Origin.Neutral, belief, settings);
+
+        Assert.Equal(settings.likedApparelScore, ApparelChoice.ScoreOffset(fitting, belief, settings), 4);
+        Assert.Equal(-settings.likedApparelScore, ApparelChoice.ScoreOffset(offSide, belief, settings), 4);
+        Assert.Equal(0f, ApparelChoice.ScoreOffset(neutral, belief, settings), 4);
+    }
 }

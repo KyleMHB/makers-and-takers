@@ -25,11 +25,12 @@ public class StatPart_GearOrigin : StatPart
         var judgement = GearJudge.Judge(req.Thing, pawn, out Belief belief, out Origin origin);
         if (judgement.Fit == Fit.NoBelief || judgement.StatMultiplier == 1f) return null;
         if (req.Thing.GetStatValue(parentStat) <= 0f) return null;
-        return "MakersAndTakers_StatExplanation".Translate(BeliefLabel(belief), OriginLabel(origin)) + ": x" + judgement.StatMultiplier.ToStringPercent();
+        // Same shape as vanilla's quality line, "label: x105%", but built in one translatable string.
+        return "MakersAndTakers_StatExplanation".Translate(BeliefLabel(belief), OriginLabel(origin), judgement.StatMultiplier.ToStringPercent());
     }
 
     public static string BeliefLabel(Belief belief) =>
-        belief == Belief.SelfMadeLiked || belief == Belief.SelfMadeLoved
+        belief.IsSelfMade()
             ? "MakersAndTakers_Belief_SelfMade".Translate()
             : "MakersAndTakers_Belief_Gleaner".Translate();
 

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<MakersAndTakers_StatExplanation>装备来源（{0}，{1}）</MakersAndTakers_StatExplanation>
+	<MakersAndTakers_StatExplanation>装备来源（{0}，{1}）：x{2}</MakersAndTakers_StatExplanation>
 	<MakersAndTakers_Belief_SelfMade>自力更生</MakersAndTakers_Belief_SelfMade>
 	<MakersAndTakers_Belief_Gleaner>拾遗者</MakersAndTakers_Belief_Gleaner>
 	<MakersAndTakers_Origin_Ours>殖民地制造</MakersAndTakers_Origin_Ours>

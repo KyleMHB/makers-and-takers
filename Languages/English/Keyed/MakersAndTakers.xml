@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- Stat breakdown line: {0} is the belief, {1} how the item is judged. Followed by ": x105%". -->
-  <MakersAndTakers_StatExplanation>Gear origin ({0}, {1})</MakersAndTakers_StatExplanation>
+  <!-- Stat breakdown line: {0} is the belief, {1} how the item is judged, {2} the multiplier as a percentage ("105%"). -->
+  <MakersAndTakers_StatExplanation>Gear origin ({0}, {1}): x{2}</MakersAndTakers_StatExplanation>
   <MakersAndTakers_Belief_SelfMade>Self-made</MakersAndTakers_Belief_SelfMade>
   <MakersAndTakers_Belief_Gleaner>Gleaner</MakersAndTakers_Belief_Gleaner>
   <MakersAndTakers_Origin_Ours>colony-made</MakersAndTakers_Origin_Ours>

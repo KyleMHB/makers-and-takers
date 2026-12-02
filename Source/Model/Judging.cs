@@ -31,13 +31,26 @@ public readonly struct Judgement
     public readonly Fit Fit;
     public readonly float StatMultiplier;
     public readonly bool CountsOffSide;
+    /// <summary>
+    /// Whether the item's origin decided the outcome (it is ours or outside, and the pawn has a belief). Carried here because
+    /// a multiplier of 1 cannot tell a neutral item from a decisive one once a bonus or penalty setting is 0.
+    /// </summary>
+    public readonly bool Decisive;
 
-    public Judgement(Fit fit, float statMultiplier, bool countsOffSide)
+    public Judgement(Fit fit, float statMultiplier, bool countsOffSide, bool decisive)
     {
         Fit = fit;
         StatMultiplier = statMultiplier;
         CountsOffSide = countsOffSide;
+        Decisive = decisive;
     }
+}
+
+public static class BeliefExtensions
+{
+    public static bool IsSelfMade(this Belief belief) => belief == Belief.SelfMadeLiked || belief == Belief.SelfMadeLoved;
+
+    public static bool IsLoved(this Belief belief) => belief == Belief.SelfMadeLoved || belief == Belief.GleanerLoved;
 }
 
 /// <summary>What an item's saved mark records. Unmarked is the default and saves nothing.</summary>
@@ -77,14 +90,13 @@ public static class Judging
 
     public static Judgement Judge(Origin origin, Belief belief, OriginSettings settings)
     {
-        if (belief == Belief.None) return new Judgement(Fit.NoBelief, 1f, false);
+        if (belief == Belief.None) return new Judgement(Fit.NoBelief, 1f, false, false);
         // Neutral gear fits either belief and is neither rewarded nor punished.
-        if (origin == Origin.Neutral) return new Judgement(Fit.Fits, 1f, false);
+        if (origin == Origin.Neutral) return new Judgement(Fit.Fits, 1f, false, false);
 
-        bool selfMade = belief == Belief.SelfMadeLiked || belief == Belief.SelfMadeLoved;
-        bool loved = belief == Belief.SelfMadeLoved || belief == Belief.GleanerLoved;
-        bool fits = (origin == Origin.Ours) == selfMade;
-        if (fits) return new Judgement(Fit.Fits, 1f + (loved ? settings.lovedBonus : settings.likedBonus), false);
-        return new Judgement(Fit.OffSide, 1f - (loved ? settings.lovedPenalty : settings.likedPenalty), loved);
+        bool loved = belief.IsLoved();
+        bool fits = (origin == Origin.Ours) == belief.IsSelfMade();
+        if (fits) return new Judgement(Fit.Fits, 1f + (loved ? settings.lovedBonus : settings.likedBonus), false, true);
+        return new Judgement(Fit.OffSide, 1f - (loved ? settings.lovedPenalty : settings.likedPenalty), loved, true);
     }
 }
