@@ -52,7 +52,7 @@ public static class GearEvents
     }
 
     public static bool IsOurs(Thing thing) =>
-        thing is ThingWithComps t && t.GetComp<CompGearOrigin>()?.Origin == Origin.Ours;
+        CompGearOrigin.Of(thing) == Origin.Ours;
 
     public static void RecordSoldOurWork(Pawn negotiator) => Record(SoldOurWorkName, negotiator);
 
