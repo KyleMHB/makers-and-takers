@@ -1,7 +1,7 @@
 # 04: Gear mood thoughts
 
 Type: build
-Status: ready-for-agent
+Status: resolved
 Blocked by: 03
 Recommended model: sonnet
 
@@ -29,3 +29,5 @@ Completed by the ticket 04 implementer, 2026-12-02. In-game batch `makers-mood` 
 - Mood values come from `OriginSettings.offSideMoodPerItem` (-2) and `allFitMood` (+4), in `Source/Model/OriginSettings.Mood.cs`. The thought classes override `BaseMoodOffset` to read them, so the XML `baseMoodEffect` values only feed the tooltip range. Ticket 07 should expose these two fields.
 - Pure rules `Judging.AllFit` and `Judging.OffSideMood` have xunit coverage (36 tests pass).
 - The ticket's "stage 2" is two off-side items, stage index 1.
+
+- 2026-12-02: in game, run 20261202-233811-makers-mood-s1-a0a9846a: makers-mood 9/9 pass after the label-check and six-item setup fixes.

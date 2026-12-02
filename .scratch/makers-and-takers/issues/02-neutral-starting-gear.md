@@ -1,7 +1,7 @@
 # 02: Neutral starting and existing gear
 
 Type: build
-Status: ready-for-agent
+Status: resolved
 Blocked by: 01
 Recommended model: opus
 
@@ -30,3 +30,5 @@ From the [spec](../spec.md), section "Neutral marking":
 - Scope of "the colony's gear": everything on player home maps, found recursively (drop-pod skyfallers included), except gear on or in other factions' pawns and their corpses (visitors, traders, raiders, prisoners) and passing trade ships' stock. Gear worn or carried by player pawns anywhere is also included (`PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_OfPlayerFaction`). Change `IsColonyHolder` if other factions' gear on the map should count too.
 - Both builds succeed and the translation check passed. No new player text.
 - Batches: `makers-newgame-gear` uses `NewGamePages`, so the real Crashlanded drop-pod start is tested. `makers-premod-save` uses the quickstart and has 3 segments. It simulates a save without the mod by clearing every colony gear mark (except one vest crafted as ours) and removing the component from `Current.Game.components` before the runner's reload. The load then takes the real pre-mod path. A second reload checks that loot gained after the first load stays outside.
+
+- 2026-12-02: in game, run 20261202-233452-run-all-s1-22121e8e: makers-newgame-gear 4/4 and makers-premod-save 7/7 pass.

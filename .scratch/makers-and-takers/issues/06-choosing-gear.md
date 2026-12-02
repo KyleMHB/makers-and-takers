@@ -1,7 +1,7 @@
 # 06: Choosing gear
 
 Type: build
-Status: ready-for-agent
+Status: resolved
 Blocked by: 01
 Recommended model: sonnet
 
@@ -31,3 +31,5 @@ From the [spec](../spec.md), sections "Apparel choice" and "Policy filters", and
 - Inspect line: `CompInspectStringExtra` on the comp, only when nobody wears or wields the item. Key `MakersAndTakers_InspectOrigin`.
 - Batch `makers-choosing` (`DevTests/ChoosingGearBatch.cs`, run order 60): scores via `ApparelScoreRaw`, `ThingFilter.Allows`, `GetInspectString`.
 - Builds 1.7 and 1.6 pass with the translation check; DevTests project compiles.
+
+- 2026-12-02: in game, run 20261202-233452-run-all-s1-22121e8e: makers-choosing 11/11 pass after the inspect-line check was made case-insensitive. Deviation: a Harmony prefix/finalizer on ApparelScoreRaw supplies the pawn, since CompGetSpecialApparelScoreOffset receives none.
