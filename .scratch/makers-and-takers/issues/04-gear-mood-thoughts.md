@@ -22,3 +22,10 @@ From the [spec](../spec.md), section "Mood":
 - The batch covers each of the above.
 
 ## Comments
+
+Completed by the ticket 04 implementer, 2026-12-02. In-game batch `makers-mood` (DevTests/GearMoodBatch.cs, RunAllOrder 40) is written and compiles but has not been run in game.
+
+- Each loved precept has two `PreceptComp_SituationalThought` comps (`Defs/PreceptDefs/GearOrigin_Loved.xml`): `GearOrigin_<Side>_OffSide` (5 stages, reason is the first off-side item's label via `{0}`) and `GearOrigin_<Side>_AllFit`. Thought defs are in `Defs/ThoughtDefs/GearOrigin_Thoughts.xml`; workers and counting are in `Source/GearOrigin/GearMood.cs`.
+- Mood values come from `OriginSettings.offSideMoodPerItem` (-2) and `allFitMood` (+4), in `Source/Model/OriginSettings.Mood.cs`. The thought classes override `BaseMoodOffset` to read them, so the XML `baseMoodEffect` values only feed the tooltip range. Ticket 07 should expose these two fields.
+- Pure rules `Judging.AllFit` and `Judging.OffSideMood` have xunit coverage (36 tests pass).
+- The ticket's "stage 2" is two off-side items, stage index 1.

@@ -68,4 +68,25 @@ public class JudgingTests
     {
         Assert.Equal(stage, Judging.OffSideStage(offSideItems));
     }
+
+    // The all-fit bonus needs at least one judged item and none off-side; neutral items fit, so they never block it.
+    [Theory]
+    [InlineData(0, 0, false)]
+    [InlineData(1, 0, true)]
+    [InlineData(4, 0, true)]
+    [InlineData(4, 1, false)]
+    [InlineData(1, 1, false)]
+    public void AllFitNeedsAnItemAndNoOffSideItem(int items, int offSideItems, bool allFit)
+    {
+        Assert.Equal(allFit, Judging.AllFit(items, offSideItems));
+    }
+
+    [Theory]
+    [InlineData(1, -2f)]
+    [InlineData(2, -4f)]
+    [InlineData(5, -10f)]
+    public void OffSideMoodIsPerItemTimesStage(int stage, float mood)
+    {
+        Assert.Equal(mood, Judging.OffSideMood(stage, new OriginSettings()), 4);
+    }
 }
