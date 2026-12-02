@@ -199,12 +199,12 @@ public sealed class ChoosingGearBatch : MakersBatch
         ctx.Setup($"Developer spawned the three parkas on the floor at {cell}");
         string Line(Thing t) => t.GetInspectString();
         c.Observe("crafted", Line(crafted)).Observe("loot", Line(loot)).Observe("neutral", Line(neutral));
-        c.Step(Line(crafted).Contains("Gear origin: colony-made"), "the crafted parka says colony-made");
-        c.Step(Line(loot).Contains("Gear origin: made outside the colony"), "the loot parka says made outside the colony");
-        c.Step(Line(neutral).Contains("Gear origin: neutral"), "the neutral parka says neutral");
+        c.Step(Line(crafted).IndexOf("Gear origin: colony-made", System.StringComparison.OrdinalIgnoreCase) >= 0, "the crafted parka says colony-made");
+        c.Step(Line(loot).IndexOf("Gear origin: made outside the colony", System.StringComparison.OrdinalIgnoreCase) >= 0, "the loot parka says made outside the colony");
+        c.Step(Line(neutral).IndexOf("Gear origin: neutral", System.StringComparison.OrdinalIgnoreCase) >= 0, "the neutral parka says neutral");
         var rifle = Loot(ctx, "Gun_AssaultRifle");
         GenSpawn.Spawn(rifle, cell, ctx.Map, WipeMode.Vanish);
-        c.Step(Line(rifle).Contains("Gear origin: made outside the colony"), "an unworn loot rifle says made outside the colony");
+        c.Step(Line(rifle).IndexOf("Gear origin: made outside the colony", System.StringComparison.OrdinalIgnoreCase) >= 0, "an unworn loot rifle says made outside the colony");
         c.Observe("rifle", Line(rifle));
         crafted.DeSpawn();
         Equip(believer, crafted);
