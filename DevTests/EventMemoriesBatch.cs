@@ -97,6 +97,8 @@ public sealed class EventMemoriesBatch : MakersBatch
 
     private static IEnumerable<Wait> RunStrip(Pawn stripper, Thing target)
     {
+        // The corpse arrives forbidden in the test colony; the game refuses to strip forbidden things.
+        target.SetForbidden(false, false);
         var job = JobMaker.MakeJob(JobDefOf.Strip, target);
         stripper.jobs.StartJob(job, JobCondition.InterruptForced);
         var wait = Wait.Until(() => !((IStrippable)target).AnythingToStrip(), 1200);
@@ -259,6 +261,9 @@ public sealed class EventMemoriesBatch : MakersBatch
         c.Step(GearEvents.IsHostileSpoils(dressedRaider), "a dressed raider is spoils");
         c.Step(!GearEvents.IsHostileSpoils(colonist), "a colonist is never spoils");
         c.Conclude();
+        // Living hostile pirates make the colonists flee instead of stripping.
+        livingNaked.Destroy();
+        dressedRaider.Destroy();
 
         SetBelief(ctx, ideo, GleanerLiked);
         Forget(members, spoils);
