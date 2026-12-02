@@ -1,7 +1,7 @@
 # 01: Liked levels, end to end
 
 Type: build
-Status: ready-for-agent
+Status: resolved
 Blocked by: none
 Recommended model: opus
 
@@ -30,3 +30,10 @@ From the [spec](../spec.md), sections "Judging rule", "Origin", "Craftable set",
 - The batch covers each of the above.
 
 ## Comments
+
+2026-12-02, built on RimWorld 1.7.5026 (1.6 compile-checked only):
+
+- Builds 1.7 and 1.6 succeed; translation check passed (run by hand and from the build); xunit 28/28 pass (`dotnet test Tests/MakersAndTakers.Tests.csproj`), covering every origin x belief pair, the origin order, settings scaling and the off-side cap of 5.
+- Batch `makers-liked` (default set: Harmony, Core, all five DLCs): run `20261202-232430-makers-liked-s1-a2105f8d`, PASS, 12/12, no logged errors. Observed: Self-made crafted flak vest x1.05 sharp with "Gear origin (Self-made, colony-made): x105%", loot x0.95; Gleaner the reverse; no precept unchanged with no line; loot assault rifle medium accuracy x0.95 / x1.05; persona plasmasword and a relic revolver (also when marked ours) x1 with no line; a real tribalwear bill marks ours, x1.05, still after its crafter left; after save and load the marks and x1.05 hold, and the save has the origin key twice (once per marked item).
+- Two setup corrections: the relic precept must be added to the ideoligion before its ThingDef is set (run `...232313`, NRE in case code); cloth stack trimmed to 75 and the unequipped persona weapon destroyed to clear a stack-limit error and a dangling-reference warning (run `...232349`).
+- Placeholder issue icon `UI/Issues/Raiding`.

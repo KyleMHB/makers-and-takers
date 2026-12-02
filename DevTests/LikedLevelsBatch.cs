@@ -174,6 +174,8 @@ public sealed class LikedLevelsBatch : MakersBatch
                     c.Step(Near(pm.ratio, 1f) && OriginLine(pm.explanation) == null, $"{belief}: persona damage unchanged, no line");
                 }
                 Unequip(believer, persona);
+                // The bond outlives the unequip; an unsaved weapon would leave a dangling reference in the save.
+                persona.Destroy();
                 c.Conclude();
             }
 
@@ -181,8 +183,9 @@ public sealed class LikedLevelsBatch : MakersBatch
             c = ctx.Begin(Relic);
             c.Subject(believer);
             var relicPrecept = (Precept_Relic)PreceptMaker.MakePrecept(PreceptDefOf.IdeoRelic);
-            relicPrecept.ThingDef = Kit.Def("Gun_Revolver");
+            // Setting ThingDef reads the precept's ideoligion, so add the precept first.
             ideo.AddPrecept(relicPrecept, init: true);
+            relicPrecept.ThingDef = Kit.Def("Gun_Revolver");
             ctx.Setup($"Developer added a revolver relic precept to {ideo.name} and generated the relic");
             var relic = relicPrecept.GenerateRelic();
             Equip(believer, relic);
@@ -209,7 +212,7 @@ public sealed class LikedLevelsBatch : MakersBatch
             var spot = Kit.Place(ctx, "CraftingSpot", area.CenterCell);
             var worker = Kit.Worker(ctx, area.CenterCell + new IntVec3(-3, 0, 0), WorkTypeDefOf.Crafting, SkillDefOf.Crafting);
             var cloth = ThingMaker.MakeThing(ThingDefOf.Cloth);
-            cloth.stackCount = 100;
+            cloth.stackCount = 75;
             GenSpawn.Spawn(cloth, area.CenterCell + new IntVec3(3, 0, 0), map);
             var recipe = DefDatabase<RecipeDef>.GetNamed("Make_Apparel_TribalA");
             var bill = (Bill_Production)recipe.MakeNewBill();
@@ -217,7 +220,7 @@ public sealed class LikedLevelsBatch : MakersBatch
             bill.repeatCount = 1;
             bill.SetPawnRestriction(worker);
             ((IBillGiver)spot).BillStack.AddBill(bill);
-            ctx.Setup($"Developer spawned 100 cloth and added a tribalwear bill (do 1, {worker.LabelShort} only) at the crafting spot");
+            ctx.Setup($"Developer spawned 75 cloth and added a tribalwear bill (do 1, {worker.LabelShort} only) at the crafting spot");
             var tribalDef = Kit.Def("Apparel_TribalA");
             var before = new HashSet<int>(AllOnMap(map).Where(t => t.def == tribalDef).Select(t => t.thingIDNumber));
             Thing tribal = null;
