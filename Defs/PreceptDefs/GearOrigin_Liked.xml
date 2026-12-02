@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- The stat effect is in code (StatPart_GearOrigin); the defNames are read by BeliefCache. -->
+
+  <PreceptDef>
+    <defName>GearOrigin_SelfMade_Liked</defName>
+    <issue>GearOrigin</issue>
+    <label>self-made: liked</label>
+    <description>Our own crafters' work is better than anything bought or taken. Weapons and apparel the colony made are a little better for those who hold this belief, and gear made anywhere else is a little worse. Starting gear, relics and items no recipe can make are neither.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+    <displayOrderInImpact>100</displayOrderInImpact>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>GearOrigin_Gleaner_Liked</defName>
+    <issue>GearOrigin</issue>
+    <label>gleaner: liked</label>
+    <description>Gear made by others carries their skill and their luck. Weapons and apparel made outside the colony are a little better for those who hold this belief, and gear the colony made is a little worse. Starting gear, relics and items no recipe can make are neither.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <displayOrderInImpact>100</displayOrderInImpact>
+  </PreceptDef>
+
+</Defs>

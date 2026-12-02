@@ -1,3 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+
+  <!-- Stat breakdown line: {0} is the belief, {1} how the item is judged. Followed by ": x105%". -->
+  <MakersAndTakers_StatExplanation>Gear origin ({0}, {1})</MakersAndTakers_StatExplanation>
+  <MakersAndTakers_Belief_SelfMade>Self-made</MakersAndTakers_Belief_SelfMade>
+  <MakersAndTakers_Belief_Gleaner>Gleaner</MakersAndTakers_Belief_Gleaner>
+  <MakersAndTakers_Origin_Ours>colony-made</MakersAndTakers_Origin_Ours>
+  <MakersAndTakers_Origin_Outside>made outside the colony</MakersAndTakers_Origin_Outside>
+  <MakersAndTakers_Origin_Neutral>neutral</MakersAndTakers_Origin_Neutral>
+
 </LanguageData>

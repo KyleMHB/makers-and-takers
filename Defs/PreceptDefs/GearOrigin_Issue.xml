@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- No precept in this issue has a default selection weight, so an ideoligion may hold none: no belief, no effect. -->
+  <IssueDef>
+    <defName>GearOrigin</defName>
+    <label>gear origin</label>
+    <!-- Placeholder icon until the mod has its own. -->
+    <iconPath>UI/Issues/Raiding</iconPath>
+  </IssueDef>
+
+</Defs>
