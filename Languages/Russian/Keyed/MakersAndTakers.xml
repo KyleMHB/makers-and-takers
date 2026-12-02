@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MakersAndTakers_StatExplanation>Происхождение снаряжения ({0}, {1})</MakersAndTakers_StatExplanation>
+	<MakersAndTakers_Belief_SelfMade>Самодельщики</MakersAndTakers_Belief_SelfMade>
+	<MakersAndTakers_Belief_Gleaner>Собиратели</MakersAndTakers_Belief_Gleaner>
+	<MakersAndTakers_Origin_Ours>сделано в колонии</MakersAndTakers_Origin_Ours>
+	<MakersAndTakers_Origin_Outside>сделано за пределами колонии</MakersAndTakers_Origin_Outside>
+	<MakersAndTakers_Origin_Neutral>нейтральное</MakersAndTakers_Origin_Neutral>
+	<MakersAndTakers_InspectOrigin>Происхождение снаряжения: {0}</MakersAndTakers_InspectOrigin>
+	<MakersAndTakers_Settings_Title>Makers and Takers</MakersAndTakers_Settings_Title>
+	<MakersAndTakers_Settings_Reset>Сбросить по умолчанию</MakersAndTakers_Settings_Reset>
+	<MakersAndTakers_Setting_likedBonus>Бонус при «нравится»</MakersAndTakers_Setting_likedBonus>
+	<MakersAndTakers_Setting_likedBonus_Desc>Бонус к характеристике для снаряжения, подходящего убеждению, если оно лишь нравится колонисту.</MakersAndTakers_Setting_likedBonus_Desc>
+	<MakersAndTakers_Setting_likedPenalty>Штраф при «нравится»</MakersAndTakers_Setting_likedPenalty>
+	<MakersAndTakers_Setting_likedPenalty_Desc>Штраф к характеристике для снаряжения вразрез с убеждением, если оно лишь нравится колонисту.</MakersAndTakers_Setting_likedPenalty_Desc>
+	<MakersAndTakers_Setting_lovedBonus>Бонус при «обожание»</MakersAndTakers_Setting_lovedBonus>
+	<MakersAndTakers_Setting_lovedBonus_Desc>Бонус к характеристике для снаряжения, подходящего убеждению, если колонист его обожает.</MakersAndTakers_Setting_lovedBonus_Desc>
+	<MakersAndTakers_Setting_lovedPenalty>Штраф при «обожание»</MakersAndTakers_Setting_lovedPenalty>
+	<MakersAndTakers_Setting_lovedPenalty_Desc>Штраф к характеристике для снаряжения вразрез с убеждением, если колонист его обожает.</MakersAndTakers_Setting_lovedPenalty_Desc>
+	<MakersAndTakers_Setting_allFitMood>Настроение при «обожание»: всё подходит</MakersAndTakers_Setting_allFitMood>
+	<MakersAndTakers_Setting_allFitMood_Desc>Настроение, пока всё, что обожающий колонист носит и держит в руках, подходит убеждению.</MakersAndTakers_Setting_allFitMood_Desc>
+	<MakersAndTakers_Setting_offSideMoodPerItem>Настроение при «обожание»: вразрез, за предмет</MakersAndTakers_Setting_offSideMoodPerItem>
+	<MakersAndTakers_Setting_offSideMoodPerItem_Desc>Настроение за каждый предмет вразрез с убеждением, не более пяти предметов.</MakersAndTakers_Setting_offSideMoodPerItem_Desc>
+	<MakersAndTakers_Setting_soldOurWorkMemory>Воспоминание о продаже нашей работы</MakersAndTakers_Setting_soldOurWorkMemory>
+	<MakersAndTakers_Setting_soldOurWorkMemory_Desc>Воспоминание, когда снаряжение, сделанное в колонии, продано.</MakersAndTakers_Setting_soldOurWorkMemory_Desc>
+	<MakersAndTakers_Setting_tookSpoilsMemory>Воспоминание о трофеях</MakersAndTakers_Setting_tookSpoilsMemory>
+	<MakersAndTakers_Setting_tookSpoilsMemory_Desc>Воспоминание, когда снаряжение снято с враждебного персонажа.</MakersAndTakers_Setting_tookSpoilsMemory_Desc>
+	<MakersAndTakers_Setting_likedApparelScore>Предпочтение одежды при «нравится»</MakersAndTakers_Setting_likedApparelScore>
+	<MakersAndTakers_Setting_likedApparelScore_Desc>Очки, добавляемые одежде, подходящей убеждению, когда колонисты выбирают, что надеть, для тех, кому это нравится.</MakersAndTakers_Setting_likedApparelScore_Desc>
+	<MakersAndTakers_Setting_lovedApparelScore>Предпочтение одежды при «обожание»</MakersAndTakers_Setting_lovedApparelScore>
+	<MakersAndTakers_Setting_lovedApparelScore_Desc>Очки, добавляемые одежде, подходящей убеждению, когда колонисты выбирают, что надеть, для тех, кто это обожает.</MakersAndTakers_Setting_lovedApparelScore_Desc>
+</LanguageData>

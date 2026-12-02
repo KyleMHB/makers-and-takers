@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MakersAndTakers_StatExplanation>装备来源（{0}，{1}）</MakersAndTakers_StatExplanation>
+	<MakersAndTakers_Belief_SelfMade>自力更生</MakersAndTakers_Belief_SelfMade>
+	<MakersAndTakers_Belief_Gleaner>拾遗者</MakersAndTakers_Belief_Gleaner>
+	<MakersAndTakers_Origin_Ours>殖民地制造</MakersAndTakers_Origin_Ours>
+	<MakersAndTakers_Origin_Outside>殖民地外制造</MakersAndTakers_Origin_Outside>
+	<MakersAndTakers_Origin_Neutral>中立</MakersAndTakers_Origin_Neutral>
+	<MakersAndTakers_InspectOrigin>装备来源：{0}</MakersAndTakers_InspectOrigin>
+	<MakersAndTakers_Settings_Title>Makers and Takers</MakersAndTakers_Settings_Title>
+	<MakersAndTakers_Settings_Reset>恢复默认值</MakersAndTakers_Settings_Reset>
+	<MakersAndTakers_Setting_likedBonus>喜爱加成</MakersAndTakers_Setting_likedBonus>
+	<MakersAndTakers_Setting_likedBonus_Desc>当殖民者只是喜爱时，符合信仰的装备所获得的属性加成。</MakersAndTakers_Setting_likedBonus_Desc>
+	<MakersAndTakers_Setting_likedPenalty>喜爱惩罚</MakersAndTakers_Setting_likedPenalty>
+	<MakersAndTakers_Setting_likedPenalty_Desc>当殖民者只是喜爱时，违背信仰的装备所受到的属性惩罚。</MakersAndTakers_Setting_likedPenalty_Desc>
+	<MakersAndTakers_Setting_lovedBonus>热爱加成</MakersAndTakers_Setting_lovedBonus>
+	<MakersAndTakers_Setting_lovedBonus_Desc>当殖民者热爱时，符合信仰的装备所获得的属性加成。</MakersAndTakers_Setting_lovedBonus_Desc>
+	<MakersAndTakers_Setting_lovedPenalty>热爱惩罚</MakersAndTakers_Setting_lovedPenalty>
+	<MakersAndTakers_Setting_lovedPenalty_Desc>当殖民者热爱时，违背信仰的装备所受到的属性惩罚。</MakersAndTakers_Setting_lovedPenalty_Desc>
+	<MakersAndTakers_Setting_allFitMood>热爱：全部符合的心情</MakersAndTakers_Setting_allFitMood>
+	<MakersAndTakers_Setting_allFitMood_Desc>热爱的殖民者穿戴和手持的一切都符合信仰时的心情值。</MakersAndTakers_Setting_allFitMood_Desc>
+	<MakersAndTakers_Setting_offSideMoodPerItem>热爱：违背信仰的心情（每件）</MakersAndTakers_Setting_offSideMoodPerItem>
+	<MakersAndTakers_Setting_offSideMoodPerItem_Desc>每件违背信仰的物品带来的心情值，最多计算五件。</MakersAndTakers_Setting_offSideMoodPerItem_Desc>
+	<MakersAndTakers_Setting_soldOurWorkMemory>出售己方作品的记忆</MakersAndTakers_Setting_soldOurWorkMemory>
+	<MakersAndTakers_Setting_soldOurWorkMemory_Desc>出售殖民地制造的装备时产生的心情记忆。</MakersAndTakers_Setting_soldOurWorkMemory_Desc>
+	<MakersAndTakers_Setting_tookSpoilsMemory>夺取战利品的记忆</MakersAndTakers_Setting_tookSpoilsMemory>
+	<MakersAndTakers_Setting_tookSpoilsMemory_Desc>从敌对人员身上剥取装备时产生的心情记忆。</MakersAndTakers_Setting_tookSpoilsMemory_Desc>
+	<MakersAndTakers_Setting_likedApparelScore>喜爱的服装偏好</MakersAndTakers_Setting_likedApparelScore>
+	<MakersAndTakers_Setting_likedApparelScore_Desc>殖民者选择穿着时，为符合信仰的服装增加的评分，适用于喜爱该信仰的人。</MakersAndTakers_Setting_likedApparelScore_Desc>
+	<MakersAndTakers_Setting_lovedApparelScore>热爱的服装偏好</MakersAndTakers_Setting_lovedApparelScore>
+	<MakersAndTakers_Setting_lovedApparelScore_Desc>殖民者选择穿着时，为符合信仰的服装增加的评分，适用于热爱该信仰的人。</MakersAndTakers_Setting_lovedApparelScore_Desc>
+</LanguageData>

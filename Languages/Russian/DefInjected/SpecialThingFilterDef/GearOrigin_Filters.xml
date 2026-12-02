@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MakersAndTakers_AllowColonyMadeApparel.label>разрешить сделанное в колонии</MakersAndTakers_AllowColonyMadeApparel.label>
+	<MakersAndTakers_AllowColonyMadeApparel.description>Разрешить одежду, изготовленную в колонии. Стартовое снаряжение, реликвии и предметы, которые нельзя изготовить, не считаются ни сделанными в колонии, ни привезёнными извне.</MakersAndTakers_AllowColonyMadeApparel.description>
+	<MakersAndTakers_AllowFromOutsideApparel.label>разрешить сделанное за пределами колонии</MakersAndTakers_AllowFromOutsideApparel.label>
+	<MakersAndTakers_AllowFromOutsideApparel.description>Разрешить одежду, сделанную не в колонии: добытую, купленную или подаренную. Стартовое снаряжение, реликвии и предметы, которые нельзя изготовить, не считаются сделанными за пределами колонии.</MakersAndTakers_AllowFromOutsideApparel.description>
+</LanguageData>

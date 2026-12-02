@@ -19,3 +19,5 @@ From the [spec](../spec.md), sections "Performance" and "Text":
 - Switching the game to Chinese or Russian shows the precepts, memes, thoughts, filters and settings in that language.
 
 ## Comments
+
+Implementer note: `DevTests/PerfBatch.cs` (batch `makers-perf`, case `perf.stat-part`) times one pass of 250 uncached stat reads (50 unspawned pawns in full gear: 4 apparel armour reads plus 1 rifle accuracy read each, half the gear marked ours) through the stat worker, with the StatPart on and then taken off the judged stats, and reports the difference. Budget: under 0.5 ms added per pass. Scale and time per read to be recorded here after the first run. Run it with the `default` mod set (`run makers-perf`); the harness `perf` batch runs in the `perf` mod set. Simplified Chinese and Russian translations of all 78 texts added under `Languages/`, glossary in `translation/glossary.md`; `rwtranslate check` passes for all three languages. Not run in game: the perf case and the in-game language switch.

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GearOrigin_SelfMade_OffSide.stages.0.label>殖民地外制造的装备：{0}</GearOrigin_SelfMade_OffSide.stages.0.label>
+	<GearOrigin_SelfMade_OffSide.stages.0.description>我穿戴的东西不是我们做的，感觉不像自己人的。</GearOrigin_SelfMade_OffSide.stages.0.description>
+	<GearOrigin_SelfMade_OffSide.stages.1.label>殖民地外制造的装备：{0}（+1）</GearOrigin_SelfMade_OffSide.stages.1.label>
+	<GearOrigin_SelfMade_OffSide.stages.1.description>我身上太多东西是陌生人做的。</GearOrigin_SelfMade_OffSide.stages.1.description>
+	<GearOrigin_SelfMade_OffSide.stages.2.label>殖民地外制造的装备：{0}（+2）</GearOrigin_SelfMade_OffSide.stages.2.label>
+	<GearOrigin_SelfMade_OffSide.stages.2.description>我的装备几乎没有一件是我们自己做的。</GearOrigin_SelfMade_OffSide.stages.2.description>
+	<GearOrigin_SelfMade_OffSide.stages.3.label>殖民地外制造的装备：{0}（+3）</GearOrigin_SelfMade_OffSide.stages.3.label>
+	<GearOrigin_SelfMade_OffSide.stages.3.description>我从头到脚都穿着陌生人的作品。</GearOrigin_SelfMade_OffSide.stages.3.description>
+	<GearOrigin_SelfMade_OffSide.stages.4.label>殖民地外制造的装备：{0} 等</GearOrigin_SelfMade_OffSide.stages.4.label>
+	<GearOrigin_SelfMade_OffSide.stages.4.description>我身上没有一样东西是我们亲手做的。真丢人。</GearOrigin_SelfMade_OffSide.stages.4.description>
+	<GearOrigin_Gleaner_OffSide.stages.0.label>殖民地制造的装备：{0}</GearOrigin_Gleaner_OffSide.stages.0.label>
+	<GearOrigin_Gleaner_OffSide.stages.0.description>我穿戴的东西是我们自己做的。别人的作品会更好。</GearOrigin_Gleaner_OffSide.stages.0.description>
+	<GearOrigin_Gleaner_OffSide.stages.1.label>殖民地制造的装备：{0}（+1）</GearOrigin_Gleaner_OffSide.stages.1.label>
+	<GearOrigin_Gleaner_OffSide.stages.1.description>我身上太多东西是我们自己亲手做的。</GearOrigin_Gleaner_OffSide.stages.1.description>
+	<GearOrigin_Gleaner_OffSide.stages.2.label>殖民地制造的装备：{0}（+2）</GearOrigin_Gleaner_OffSide.stages.2.label>
+	<GearOrigin_Gleaner_OffSide.stages.2.description>我的装备几乎没有一件来自别处。</GearOrigin_Gleaner_OffSide.stages.2.description>
+	<GearOrigin_Gleaner_OffSide.stages.3.label>殖民地制造的装备：{0}（+3）</GearOrigin_Gleaner_OffSide.stages.3.label>
+	<GearOrigin_Gleaner_OffSide.stages.3.description>我从头到脚都是自己人的作品。这里面哪有运气可言？</GearOrigin_Gleaner_OffSide.stages.3.description>
+	<GearOrigin_Gleaner_OffSide.stages.4.label>殖民地制造的装备：{0} 等</GearOrigin_Gleaner_OffSide.stages.4.label>
+	<GearOrigin_Gleaner_OffSide.stages.4.description>我身上没有一样东西来自别人。真丢人。</GearOrigin_Gleaner_OffSide.stages.4.description>
+	<GearOrigin_SelfMade_AllFit.stages.0.label>穿戴自己人的作品</GearOrigin_SelfMade_AllFit.stages.0.label>
+	<GearOrigin_SelfMade_AllFit.stages.0.description>我穿戴和手持的一切都是我们亲手做的，或者不属于任何人。这感觉很对。</GearOrigin_SelfMade_AllFit.stages.0.description>
+	<GearOrigin_Gleaner_AllFit.stages.0.label>穿戴他人的作品</GearOrigin_Gleaner_AllFit.stages.0.label>
+	<GearOrigin_Gleaner_AllFit.stages.0.description>我穿戴和手持的一切都是别人做的，或者不属于任何人。这感觉很对。</GearOrigin_Gleaner_AllFit.stages.0.description>
+</LanguageData>

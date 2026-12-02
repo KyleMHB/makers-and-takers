@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GearOrigin_SelfMade_Liked.label>самодельщики: нравится</GearOrigin_SelfMade_Liked.label>
+	<GearOrigin_SelfMade_Liked.description>Работа наших мастеров лучше всего купленного или отнятого. Оружие и одежда, сделанные в колонии, немного лучше для тех, кто придерживается этого убеждения, а снаряжение со стороны немного хуже. Стартовое снаряжение, реликвии и предметы, которые нельзя изготовить, не относятся ни к тем, ни к другим.</GearOrigin_SelfMade_Liked.description>
+	<GearOrigin_Gleaner_Liked.label>собиратели: нравится</GearOrigin_Gleaner_Liked.label>
+	<GearOrigin_Gleaner_Liked.description>Чужое снаряжение несёт в себе мастерство и удачу создателей. Оружие и одежда, сделанные за пределами колонии, немного лучше для тех, кто придерживается этого убеждения, а снаряжение колонии немного хуже. Стартовое снаряжение, реликвии и предметы, которые нельзя изготовить, не относятся ни к тем, ни к другим.</GearOrigin_Gleaner_Liked.description>
+</LanguageData>

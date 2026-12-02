@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GearOrigin_SelfMade_Loved.label>自力更生：热爱</GearOrigin_SelfMade_Loved.label>
+	<GearOrigin_SelfMade_Loved.description>我们自己工匠的作品是殖民地的骄傲。对持有此信仰的人来说，殖民地制造的武器和服装明显更好，其他地方制造的装备则更差。初始装备、圣物以及无法通过配方制造的物品不算在内。</GearOrigin_SelfMade_Loved.description>
+	<GearOrigin_SelfMade_Loved.comps.0.description>违背信仰的装备</GearOrigin_SelfMade_Loved.comps.0.description>
+	<GearOrigin_SelfMade_Loved.comps.1.description>装备全部符合</GearOrigin_SelfMade_Loved.comps.1.description>
+	<GearOrigin_Gleaner_Loved.label>拾遗者：热爱</GearOrigin_Gleaner_Loved.label>
+	<GearOrigin_Gleaner_Loved.description>他人制造的装备带着他们的技艺和运气。对持有此信仰的人来说，殖民地外制造的武器和服装明显更好，殖民地制造的装备则更差。初始装备、圣物以及无法通过配方制造的物品不算在内。</GearOrigin_Gleaner_Loved.description>
+	<GearOrigin_Gleaner_Loved.comps.0.description>违背信仰的装备</GearOrigin_Gleaner_Loved.comps.0.description>
+	<GearOrigin_Gleaner_Loved.comps.1.description>装备全部符合</GearOrigin_Gleaner_Loved.comps.1.description>
+</LanguageData>

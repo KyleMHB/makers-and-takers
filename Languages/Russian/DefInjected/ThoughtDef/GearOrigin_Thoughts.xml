@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GearOrigin_SelfMade_OffSide.stages.0.label>снаряжение сделано за пределами колонии: {0}</GearOrigin_SelfMade_OffSide.stages.0.label>
+	<GearOrigin_SelfMade_OffSide.stages.0.description>На мне вещь, которую сделали не мы. Она не кажется нашей.</GearOrigin_SelfMade_OffSide.stages.0.description>
+	<GearOrigin_SelfMade_OffSide.stages.1.label>снаряжение сделано за пределами колонии: {0} (+1)</GearOrigin_SelfMade_OffSide.stages.1.label>
+	<GearOrigin_SelfMade_OffSide.stages.1.description>Слишком многое из того, что я ношу, сделали чужаки.</GearOrigin_SelfMade_OffSide.stages.1.description>
+	<GearOrigin_SelfMade_OffSide.stages.2.label>снаряжение сделано за пределами колонии: {0} (+2)</GearOrigin_SelfMade_OffSide.stages.2.label>
+	<GearOrigin_SelfMade_OffSide.stages.2.description>Почти ничего из моего снаряжения не сделано нашими руками.</GearOrigin_SelfMade_OffSide.stages.2.description>
+	<GearOrigin_SelfMade_OffSide.stages.3.label>снаряжение сделано за пределами колонии: {0} (+3)</GearOrigin_SelfMade_OffSide.stages.3.label>
+	<GearOrigin_SelfMade_OffSide.stages.3.description>Я одет в работу чужаков с головы до ног.</GearOrigin_SelfMade_OffSide.stages.3.description>
+	<GearOrigin_SelfMade_OffSide.stages.4.label>снаряжение сделано за пределами колонии: {0} и др.</GearOrigin_SelfMade_OffSide.stages.4.label>
+	<GearOrigin_SelfMade_OffSide.stages.4.description>Ничто из того, что я ношу, не сделано нашими руками. Это позор.</GearOrigin_SelfMade_OffSide.stages.4.description>
+	<GearOrigin_Gleaner_OffSide.stages.0.label>снаряжение сделано в колонии: {0}</GearOrigin_Gleaner_OffSide.stages.0.label>
+	<GearOrigin_Gleaner_OffSide.stages.0.description>На мне вещь, которую мы сделали сами. Чужая работа была бы лучше.</GearOrigin_Gleaner_OffSide.stages.0.description>
+	<GearOrigin_Gleaner_OffSide.stages.1.label>снаряжение сделано в колонии: {0} (+1)</GearOrigin_Gleaner_OffSide.stages.1.label>
+	<GearOrigin_Gleaner_OffSide.stages.1.description>Слишком многое из того, что я ношу, сделано нашими руками.</GearOrigin_Gleaner_OffSide.stages.1.description>
+	<GearOrigin_Gleaner_OffSide.stages.2.label>снаряжение сделано в колонии: {0} (+2)</GearOrigin_Gleaner_OffSide.stages.2.label>
+	<GearOrigin_Gleaner_OffSide.stages.2.description>Почти ничего из моего снаряжения не пришло со стороны.</GearOrigin_Gleaner_OffSide.stages.2.description>
+	<GearOrigin_Gleaner_OffSide.stages.3.label>снаряжение сделано в колонии: {0} (+3)</GearOrigin_Gleaner_OffSide.stages.3.label>
+	<GearOrigin_Gleaner_OffSide.stages.3.description>Я одет в нашу собственную работу с головы до ног. Где тут удача?</GearOrigin_Gleaner_OffSide.stages.3.description>
+	<GearOrigin_Gleaner_OffSide.stages.4.label>снаряжение сделано в колонии: {0} и др.</GearOrigin_Gleaner_OffSide.stages.4.label>
+	<GearOrigin_Gleaner_OffSide.stages.4.description>Ничто из того, что я ношу, не пришло от других. Это позор.</GearOrigin_Gleaner_OffSide.stages.4.description>
+	<GearOrigin_SelfMade_AllFit.stages.0.label>ношу нашу работу</GearOrigin_SelfMade_AllFit.stages.0.label>
+	<GearOrigin_SelfMade_AllFit.stages.0.description>Всё, что я ношу и держу в руках, сделано нашими руками или ничьё вовсе. Это правильно.</GearOrigin_SelfMade_AllFit.stages.0.description>
+	<GearOrigin_Gleaner_AllFit.stages.0.label>ношу чужую работу</GearOrigin_Gleaner_AllFit.stages.0.label>
+	<GearOrigin_Gleaner_AllFit.stages.0.description>Всё, что я ношу и держу в руках, сделано кем-то другим или ничьё вовсе. Это правильно.</GearOrigin_Gleaner_AllFit.stages.0.description>
+</LanguageData>
