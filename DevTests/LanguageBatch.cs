@@ -35,7 +35,8 @@ public sealed class LanguageBatch : MakersBatch
     {
         yield return Wait.Ticks(1);
         var language = LanguageDatabase.activeLanguage;
-        string folder = language?.folderName ?? "English";
+        // A vanilla language's folderName is the full "Russian (Русский)"; mods use the short legacy name, "Russian".
+        string folder = language?.LegacyFolderName ?? "English";
         var mod = LoadedModManager.RunningModsListForReading.FirstOrDefault(m => m.PackageIdPlayerFacing.Equals(Harness.Settings.PackageId, StringComparison.OrdinalIgnoreCase));
         string langDir = mod == null ? null : Path.Combine(mod.RootDir, "Languages", folder);
 
