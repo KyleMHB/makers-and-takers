@@ -1,7 +1,7 @@
 # 07: Settings
 
 Type: build
-Status: ready-for-agent
+Status: resolved
 Blocked by: 03, 04, 05, 06
 Recommended model: sonnet
 
@@ -31,3 +31,5 @@ From the [spec](../spec.md), section "Settings":
 - Batch `makers-settings` (`DevTests/SettingsBatch.cs`, order 70): liked bonus 10% and penalty 20% change a crafted and a loot vest's armour at once; off-side mood -3 gives -6 for two items; the took-spoils thought stage follows `ApplySettings`; reset on a scratch settings object returns every row to default. It mutates `MakersAndTakersMod.Values` and restores in a `finally`, and never calls `Write()`.
 - Not covered by the batch: the restart persistence and the window layout (hand check: open Options > Mod settings > Makers and Takers).
 - Verified: both builds and translation check pass, 52 unit tests pass, DevTests project builds. RimWorld not launched.
+
+- 2026-12-02: in game, run 20261202-233906-run-all-s1-4786a015: makers-settings 4/4 pass (stat and thought under non-default settings, live). Restart persistence and window layout not observed in game; pending a hand check.
