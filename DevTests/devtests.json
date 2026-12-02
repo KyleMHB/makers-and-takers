@@ -1,0 +1,18 @@
+{
+  "name": "Makers and Takers",
+  "argPrefix": "makers",
+  "modDir": "E:/Steam/steamapps/common/RimWorld/Mods/Makers and Takers",
+  "productionDll": "1.7/Assemblies/MakersAndTakers.dll",
+  "devBuild": "work/devtests/MakersAndTakers.DevTests.dll",
+  "devProject": "DevTests/MakersAndTakers.DevTests.csproj",
+  "evidenceFolder": "MakersAndTakersTests",
+  "runtimeFolders": ["About", "1.6", "1.7", "Defs", "Patches", "Languages", "Textures"],
+  "runtimeFiles": ["LoadFolders.xml", "LICENSE"],
+  "modSets": {
+    "default": ["brrainz.harmony", "ludeon.rimworld", "ludeon.rimworld.royalty", "ludeon.rimworld.ideology",
+                "ludeon.rimworld.biotech", "ludeon.rimworld.anomaly", "ludeon.rimworld.odyssey", "kylemhb.makersandtakers"],
+    "perf": ["brrainz.harmony", "dubwise.dubsperformanceanalyzer.steam", "ludeon.rimworld", "ludeon.rimworld.royalty",
+             "ludeon.rimworld.ideology", "ludeon.rimworld.biotech", "ludeon.rimworld.anomaly", "ludeon.rimworld.odyssey",
+             "kylemhb.makersandtakers"]
+  }
+}
