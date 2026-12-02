@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Mood of the loved levels. The mood each stage gives is read from the settings (Thought_OffSideGear, Thought_AllGearFits);
+       the baseMoodEffect values here are the defaults, for the tooltip's range. {0} is the first off-side item's label. -->
+
+  <ThoughtDef Name="GearOrigin_OffSideBase" Abstract="True">
+    <workerClass>MakersAndTakers.GearOrigin.ThoughtWorker_Precept_OffSideGear</workerClass>
+    <thoughtClass>MakersAndTakers.GearOrigin.Thought_OffSideGear</thoughtClass>
+    <validWhileDespawned>true</validWhileDespawned>
+  </ThoughtDef>
+
+  <ThoughtDef ParentName="GearOrigin_OffSideBase">
+    <defName>GearOrigin_SelfMade_OffSide</defName>
+    <stages>
+      <li>
+        <label>gear made outside the colony: {0}</label>
+        <description>I'm wearing something we didn't make. It doesn't feel like ours.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>gear made outside the colony: {0} (+1)</label>
+        <description>Too much of what I carry was made by strangers.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+      <li>
+        <label>gear made outside the colony: {0} (+2)</label>
+        <description>Hardly any of my gear is our own work.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>gear made outside the colony: {0} (+3)</label>
+        <description>I'm dressed in strangers' work from head to toe.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+      <li>
+        <label>gear made outside the colony: {0} etc</label>
+        <description>Nothing I carry was made by our hands. It's shameful.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef ParentName="GearOrigin_OffSideBase">
+    <defName>GearOrigin_Gleaner_OffSide</defName>
+    <stages>
+      <li>
+        <label>colony-made gear: {0}</label>
+        <description>I'm wearing something we made ourselves. Anyone else's work would be better.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>colony-made gear: {0} (+1)</label>
+        <description>Too much of what I carry was made by our own hands.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+      <li>
+        <label>colony-made gear: {0} (+2)</label>
+        <description>Hardly any of my gear came from somewhere else.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>colony-made gear: {0} (+3)</label>
+        <description>I'm dressed in our own work from head to toe. Where's the luck in that?</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+      <li>
+        <label>colony-made gear: {0} etc</label>
+        <description>Nothing I carry came from anyone else. It's shameful.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef Name="GearOrigin_AllFitBase" Abstract="True">
+    <workerClass>MakersAndTakers.GearOrigin.ThoughtWorker_Precept_AllGearFits</workerClass>
+    <thoughtClass>MakersAndTakers.GearOrigin.Thought_AllGearFits</thoughtClass>
+    <validWhileDespawned>true</validWhileDespawned>
+  </ThoughtDef>
+
+  <ThoughtDef ParentName="GearOrigin_AllFitBase">
+    <defName>GearOrigin_SelfMade_AllFit</defName>
+    <stages>
+      <li>
+        <label>wearing our own work</label>
+        <description>Everything I wear and carry was made by our own hands, or belongs to no one's. It feels right.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef ParentName="GearOrigin_AllFitBase">
+    <defName>GearOrigin_Gleaner_AllFit</defName>
+    <stages>
+      <li>
+        <label>wearing others' work</label>
+        <description>Everything I wear and carry was made by someone else, or belongs to no one's. It feels right.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>
