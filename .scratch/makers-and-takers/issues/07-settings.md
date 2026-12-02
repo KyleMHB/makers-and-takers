@@ -21,3 +21,13 @@ From the [spec](../spec.md), section "Settings":
 - The batch covers one stat and one thought under non-default settings.
 
 ## Comments
+
+### Implementation note (ticket 07 implementer)
+
+- `Source/MakersAndTakersSettings.cs`: a `ModSettings` holding the `OriginSettings` instance and a `Rows` table (key, label/description keys, range, step, percent flag) that drives both the sliders and the save. One Scribe key per row, named after the field. `MakersAndTakersMod.Values` is now the saved instance; the Mod constructor loads it.
+- `MakersAndTakersMod.DoSettingsWindowContents` draws a scrolling slider list, shows percentages for stat fractions and signed numbers for mood, and has a Reset to defaults button. Any change calls `GearEvents.ApplySettings`; stats, thoughts and apparel scores already read `Values` live, so nothing else is refreshed and the belief cache is untouched.
+- Ranges: bonus/penalty 0 to 50% step 1%, all-fit 0 to 20, off-side -10 to 0, memories -20 to 20, apparel score offsets 0 to 2 step 0.05.
+- New Keyed strings appended (`MakersAndTakers_Settings_*`, `MakersAndTakers_Setting_<field>[_Desc]`). Chinese and Russian are untranslated, as for the rest.
+- Batch `makers-settings` (`DevTests/SettingsBatch.cs`, order 70): liked bonus 10% and penalty 20% change a crafted and a loot vest's armour at once; off-side mood -3 gives -6 for two items; the took-spoils thought stage follows `ApplySettings`; reset on a scratch settings object returns every row to default. It mutates `MakersAndTakersMod.Values` and restores in a `finally`, and never calls `Write()`.
+- Not covered by the batch: the restart persistence and the window layout (hand check: open Options > Mod settings > Makers and Takers).
+- Verified: both builds and translation check pass, 52 unit tests pass, DevTests project builds. RimWorld not launched.
