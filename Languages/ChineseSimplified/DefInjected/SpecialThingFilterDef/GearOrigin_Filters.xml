@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MakersAndTakers_AllowColonyMadeApparel.label>允许殖民地制造的</MakersAndTakers_AllowColonyMadeApparel.label>
+	<MakersAndTakers_AllowColonyMadeApparel.description>允许殖民地制作的服装。初始装备、圣物以及无法通过配方制造的物品既不算殖民地制造，也不算外来。</MakersAndTakers_AllowColonyMadeApparel.description>
+	<MakersAndTakers_AllowFromOutsideApparel.label>允许殖民地外制造的</MakersAndTakers_AllowFromOutsideApparel.label>
+	<MakersAndTakers_AllowFromOutsideApparel.description>允许非殖民地制造的服装：缴获、购买或获赠的。初始装备、圣物以及无法通过配方制造的物品不算外来。</MakersAndTakers_AllowFromOutsideApparel.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GearOrigin_KnowSoldOurWork.stages.0.label>продано снаряжение колонии</GearOrigin_KnowSoldOurWork.stages.0.label>
+	<GearOrigin_KnowSoldOurWork.stages.0.description>Мы продали снаряжение, сделанное нашими руками. Оно было создано, чтобы им пользовались, а не чтобы его отдавали.</GearOrigin_KnowSoldOurWork.stages.0.description>
+	<GearOrigin_TookSpoils.stages.0.label>взял снаряжение врага</GearOrigin_TookSpoils.stages.0.label>
+	<GearOrigin_TookSpoils.stages.0.description>Я снял хорошее снаряжение с врага. Чужое мастерство теперь служит мне.</GearOrigin_TookSpoils.stages.0.description>
+</LanguageData>

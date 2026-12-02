@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<GearOrigin_SelfMade_Loved.label>самодельщики: обожание</GearOrigin_SelfMade_Loved.label>
+	<GearOrigin_SelfMade_Loved.description>Работа наших мастеров — гордость колонии. Оружие и одежда, сделанные в колонии, заметно лучше для тех, кто придерживается этого убеждения, а снаряжение со стороны хуже. Стартовое снаряжение, реликвии и предметы, которые нельзя изготовить, не относятся ни к тем, ни к другим.</GearOrigin_SelfMade_Loved.description>
+	<GearOrigin_SelfMade_Loved.comps.0.description>Снаряжение вразрез с верой</GearOrigin_SelfMade_Loved.comps.0.description>
+	<GearOrigin_SelfMade_Loved.comps.1.description>Всё снаряжение подходит</GearOrigin_SelfMade_Loved.comps.1.description>
+	<GearOrigin_Gleaner_Loved.label>собиратели: обожание</GearOrigin_Gleaner_Loved.label>
+	<GearOrigin_Gleaner_Loved.description>Чужое снаряжение несёт в себе мастерство и удачу создателей. Оружие и одежда, сделанные за пределами колонии, заметно лучше для тех, кто придерживается этого убеждения, а снаряжение колонии хуже. Стартовое снаряжение, реликвии и предметы, которые нельзя изготовить, не относятся ни к тем, ни к другим.</GearOrigin_Gleaner_Loved.description>
+	<GearOrigin_Gleaner_Loved.comps.0.description>Снаряжение вразрез с верой</GearOrigin_Gleaner_Loved.comps.0.description>
+	<GearOrigin_Gleaner_Loved.comps.1.description>Всё снаряжение подходит</GearOrigin_Gleaner_Loved.comps.1.description>
+</LanguageData>
