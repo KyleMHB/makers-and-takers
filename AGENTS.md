@@ -30,6 +30,12 @@ Makers and Takers (packageId `kylemhb.makersandtakers`, working title) is a RimW
 - Deploy to `RimWorld/Mods/Makers and Takers`: `powershell -ExecutionPolicy Bypass -File deploy.ps1`
 - Enable the commit hook once per clone: `git config core.hooksPath .githooks`
 
+## Testing
+
+Authorized 2026-12-02, on the same terms as the Lumen repos: agents may launch RimWorld to run this mod's Dev Tests batches, and may use computer use for visual and UI checks and for failures the report and log can't explain. Prefer the shell launcher over computer use. Launches are serial, one agent at a time, across every repo that uses the shared runner. Each batch uses a fresh disposable quickstart in the shared runner's own save-data folder. Never touch the user's saves, active colony or `ModsConfig.xml`. Respect any explicit stop.
+
+Reusable test execution lives in `E:/Coding/Rimworld/RimWorldDevTests`; this mod's cases and hooks stay in `DevTests/` (set up by ticket 01). Until this repo has its own test orchestration doc, follow Lumen Stones' [test orchestration](../Lumen%20Stones/docs/agents/test-orchestration.md) for the run contract, triage order, working rules, standing decisions and guardrails, reading its Lumen Stones commands and paths as this mod's equivalents. Before creating test cases, read its [test setup recipes](../Lumen%20Stones/docs/agents/test-setup-recipes.md). The judging rule's xunit tests live in `Tests/`. For this testing work, these rules replace the shared verification and no-test-harness rules. The DevTests DLL never goes into `1.7/Assemblies`; close the runner session when finished.
+
 ## Agent skills
 
 ### Issue tracker
