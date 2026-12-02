@@ -9,4 +9,7 @@
   <MakersAndTakers_Origin_Outside>made outside the colony</MakersAndTakers_Origin_Outside>
   <MakersAndTakers_Origin_Neutral>neutral</MakersAndTakers_Origin_Neutral>
 
+  <!-- Inspect line on weapons and apparel nobody wears: {0} is how the item is judged. -->
+  <MakersAndTakers_InspectOrigin>Gear origin: {0}</MakersAndTakers_InspectOrigin>
+
 </LanguageData>

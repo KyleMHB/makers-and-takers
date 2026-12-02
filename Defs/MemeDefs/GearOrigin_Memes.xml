@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Both memes carry the same exclusion tag, so an ideoligion holds at most one. Placeholder icons are vanilla's until the mod has its own. -->
+
+  <MemeDef>
+    <defName>GearOrigin_SelfMade</defName>
+    <label>self-made</label>
+    <description>What our own hands make is worth more than what others hand us.</description>
+    <iconPath>UI/Memes/Individualist</iconPath>
+    <groupDef>Misc</groupDef>
+    <impact>1</impact>
+    <exclusionTags>
+      <li>GearOriginSide</li>
+    </exclusionTags>
+    <requireOne>
+      <li>
+        <li>GearOrigin_SelfMade_Loved</li>
+      </li>
+    </requireOne>
+    <generalRules>
+      <rulesStrings>
+        <li>memeAdjective->self-made</li>
+        <li>memeAdjective->crafting</li>
+        <li>memeHyphenPrefix->maker</li>
+        <li>memeConcept->craft</li>
+        <li>memeConcept->workmanship</li>
+        <li>memeLeaderNoun->master</li>
+        <li>memeMoralist->chaplain</li>
+      </rulesStrings>
+    </generalRules>
+    <descriptionMaker>
+      <rules>
+        <rulesStrings>
+          <!-- theist myth -->
+          <li>creation(tag=meme_GearOrigin_SelfMade)        ->[deity0_name] shaped the world with [deity0_possessive] own hands, and nothing in it was borrowed.</li>
+          <li>episode(uses=1,tag=meme_GearOrigin_SelfMade)  ->[deity0_name] refused every gift from the other spirits and forged [deity0_possessive] own tools, and they never failed [deity0_objective].</li>
+          <!-- theist founder -->
+          <li>intro(tag=meme_GearOrigin_SelfMade)           ->The [place_summary] [place_name] was a workshop town where [deity0_name] was said to guide every hand.</li>
+          <li>conflict(tag=meme_GearOrigin_SelfMade)        ->A [foeLeader] flooded the town with cheap goods, and declared [foeLeader_objective]self an enemy of [deity0_name].</li>
+          <li>founderJoin(tag=meme_GearOrigin_SelfMade)     ->A master craftsperson named [founderName] arose, and [founder_possessive] workshop armed every follower against the [foeSoldiers].</li>
+          <li>victory(tag=meme_GearOrigin_SelfMade)         ->[founderName] and the [memberNamePlural] outfitted themselves from their own forges and looms, and eventually the [foeLeader] was forced to surrender.</li>
+          <!-- ideological founder -->
+          <li>setup(tag=meme_GearOrigin_SelfMade)           ->[founderName] watched a bought blade fail at the worst moment, and swore never to trust gear from a stranger again.</li>
+          <li>story(uses=1,tag=meme_GearOrigin_SelfMade)    ->[founderName] spent a winter learning the craft alone, and that spring walked out in the first coat [founder_pronoun] had ever made.</li>
+          <!-- ideological lesson -->
+          <li>lessonIntro(tag=meme_GearOrigin_SelfMade)         ->Every tool in my hand taught me something. The first lesson was that</li>
+          <li>lesson(tag=meme_GearOrigin_SelfMade)              ->you can only trust what you made</li>
+          <li>lesson(tag=meme_GearOrigin_SelfMade)              ->a borrowed edge cuts the borrower</li>
+          <li>lessonReinforcement(tag=meme_GearOrigin_SelfMade) ->Learn the craft, and you will never need to beg.</li>
+          <!-- archist -->
+          <li>archistBasis(tag=meme_GearOrigin_SelfMade)    ->Humanity built the machines that became the archotechs, and what we build ourselves still serves us best.</li>
+          <li>archistFact(tag=meme_GearOrigin_SelfMade)     ->The archotechs were made, not found, and making is the nearest thing to their power we can reach.</li>
+          <li>archistProphecy(tag=meme_GearOrigin_SelfMade) ->[inTheEnd], humanity will build an archotech relic, [relic0_name], with no help from anyone.</li>
+          <!-- animist -->
+          <li>animistFact(tag=meme_GearOrigin_SelfMade)     ->A spirit lives in every thing its maker put effort into, and it favors them above all others.</li>
+          <li>animistProphecy(tag=meme_GearOrigin_SelfMade) ->Our universe will finalize when every thing in it has been made by someone who loved it.</li>
+        </rulesStrings>
+      </rules>
+    </descriptionMaker>
+  </MemeDef>
+
+  <MemeDef>
+    <defName>GearOrigin_Gleaner</defName>
+    <label>gleaner</label>
+    <description>The best gear was made by someone else, and we are the ones who carry it on.</description>
+    <iconPath>UI/Memes/Raider</iconPath>
+    <groupDef>Misc</groupDef>
+    <impact>1</impact>
+    <exclusionTags>
+      <li>GearOriginSide</li>
+    </exclusionTags>
+    <requireOne>
+      <li>
+        <li>GearOrigin_Gleaner_Loved</li>
+      </li>
+    </requireOne>
+    <generalRules>
+      <rulesStrings>
+        <li>memeAdjective->gleaning</li>
+        <li>memeAdjective->scavenging</li>
+        <li>memeHyphenPrefix->glean</li>
+        <li>memeConcept->salvage</li>
+        <li>memeConcept->inheritance</li>
+        <li>memeLeaderNoun->collector</li>
+        <li>memeMoralist->chaplain</li>
+      </rulesStrings>
+    </generalRules>
+    <descriptionMaker>
+      <rules>
+        <rulesStrings>
+          <!-- theist myth -->
+          <li>creation(tag=meme_GearOrigin_Gleaner)        ->[deity0_name] made nothing, and gathered everything the other spirits left behind.</li>
+          <li>episode(uses=1,tag=meme_GearOrigin_Gleaner)  ->[deity0_name] walked the fields after the great battle and took up the fallen spirits' weapons, and none was ever used so well.</li>
+          <!-- theist founder -->
+          <li>intro(tag=meme_GearOrigin_Gleaner)           ->The [place_summary] [place_name] was built on a battlefield, where [deity0_name] was said to bless those who gather.</li>
+          <li>conflict(tag=meme_GearOrigin_Gleaner)        ->A [foeLeader] called gathering from the fallen shameful, and declared [foeLeader_objective]self an enemy of [deity0_name].</li>
+          <li>founderJoin(tag=meme_GearOrigin_Gleaner)     ->A gatherer named [founderName] arose, and [founder_possessive] followers wore the best of what the [foeSoldiers] left behind.</li>
+          <li>victory(tag=meme_GearOrigin_Gleaner)         ->[founderName] and the [memberNamePlural] took up the arms of the fallen, and eventually the [foeLeader] was forced to surrender.</li>
+          <!-- ideological founder -->
+          <li>setup(tag=meme_GearOrigin_Gleaner)           ->[founderName] found a dead soldier's coat on the road, and it fit better than anything [founder_pronoun] had ever owned.</li>
+          <li>story(uses=1,tag=meme_GearOrigin_Gleaner)    ->[founderName] wore other people's gear for years, and learned to read a stranger's skill in every stitch.</li>
+          <!-- ideological lesson -->
+          <li>lessonIntro(tag=meme_GearOrigin_Gleaner)         ->The road taught me one thing about gear, and that is</li>
+          <li>lesson(tag=meme_GearOrigin_Gleaner)              ->someone better made it, so use it</li>
+          <li>lesson(tag=meme_GearOrigin_Gleaner)              ->what was made for others fits those who take it up</li>
+          <li>lessonReinforcement(tag=meme_GearOrigin_Gleaner) ->Pride in making is pride that never learned to gather.</li>
+          <!-- archist -->
+          <li>archistBasis(tag=meme_GearOrigin_Gleaner)    ->Humanity inherited the world from those before it, and inheriting well is its own skill.</li>
+          <li>archistFact(tag=meme_GearOrigin_Gleaner)     ->The archotechs gather the work of countless minds into one, and we gather the work of countless hands.</li>
+          <li>archistProphecy(tag=meme_GearOrigin_Gleaner) ->[inTheEnd], humanity will recover an archotech relic, [relic0_name], from the ruins of those who made it.</li>
+          <!-- animist -->
+          <li>animistFact(tag=meme_GearOrigin_Gleaner)     ->Spirits cling to what was made before, and they bless the ones who carry them on.</li>
+          <li>animistProphecy(tag=meme_GearOrigin_Gleaner) ->Our universe will finalize when everything made has passed through the hands of those who valued it.</li>
+        </rulesStrings>
+      </rules>
+    </descriptionMaker>
+  </MemeDef>
+
+</Defs>

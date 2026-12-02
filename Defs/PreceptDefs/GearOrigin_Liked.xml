@@ -11,6 +11,9 @@
     <impact>Low</impact>
     <displayOrderInIssue>20</displayOrderInIssue>
     <displayOrderInImpact>100</displayOrderInImpact>
+    <conflictingMemes>
+      <li>GearOrigin_Gleaner</li>
+    </conflictingMemes>
   </PreceptDef>
 
   <PreceptDef>
@@ -21,6 +24,9 @@
     <impact>Low</impact>
     <displayOrderInIssue>10</displayOrderInIssue>
     <displayOrderInImpact>100</displayOrderInImpact>
+    <conflictingMemes>
+      <li>GearOrigin_SelfMade</li>
+    </conflictingMemes>
   </PreceptDef>
 
 </Defs>
