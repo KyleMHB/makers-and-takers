@@ -34,6 +34,11 @@
         <eventDef>GearOrigin_SoldOurWork</eventDef>
         <thought>GearOrigin_KnowSoldOurWork</thought>
       </li>
+      <!-- The game's "knows" notification skips the doer, so the seller needs this to get the same memory. -->
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>GearOrigin_SoldOurWork</eventDef>
+        <thought>GearOrigin_KnowSoldOurWork</thought>
+      </li>
     </comps>
   </PreceptDef>
 
