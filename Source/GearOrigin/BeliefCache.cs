@@ -12,7 +12,7 @@ namespace MakersAndTakers.GearOrigin;
 /// </summary>
 public static class BeliefCache
 {
-    // The precept defs that carry a belief. Loved levels (ticket 03) are looked up by name, so adding their defs is enough.
+    // The precept defs that carry a belief. Looked up by name and skipped when missing, so a def that fails to load only disables its own level.
     private static readonly (string defName, Belief belief)[] BeliefDefNames =
     {
         ("GearOrigin_SelfMade_Liked", Belief.SelfMadeLiked),
