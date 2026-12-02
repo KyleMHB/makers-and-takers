@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<MakersAndTakers_StatExplanation>Происхождение снаряжения ({0}, {1}): x{2}</MakersAndTakers_StatExplanation>
+	<MakersAndTakers_StatExplanation>Происхождение снаряжения ({0}, {1})</MakersAndTakers_StatExplanation>
 	<MakersAndTakers_Belief_SelfMade>Самодельщики</MakersAndTakers_Belief_SelfMade>
 	<MakersAndTakers_Belief_Gleaner>Собиратели</MakersAndTakers_Belief_Gleaner>
 	<MakersAndTakers_Origin_Ours>сделано в колонии</MakersAndTakers_Origin_Ours>

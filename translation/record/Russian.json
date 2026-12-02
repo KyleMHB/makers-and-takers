@@ -78,5 +78,5 @@
  "Keyed:MakersAndTakers_Setting_tookSpoilsMemory_Desc": "Mood memory when gear is stripped from a hostile pawn.",
  "Keyed:MakersAndTakers_Settings_Reset": "Reset to defaults",
  "Keyed:MakersAndTakers_Settings_Title": "Makers and Takers",
- "Keyed:MakersAndTakers_StatExplanation": "Gear origin ({0}, {1}): x{2}"
+ "Keyed:MakersAndTakers_StatExplanation": "Gear origin ({0}, {1})"
 }

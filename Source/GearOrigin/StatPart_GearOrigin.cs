@@ -25,8 +25,9 @@ public class StatPart_GearOrigin : StatPart
         var judgement = GearJudge.Judge(req.Thing, pawn, out Belief belief, out Origin origin);
         if (judgement.Fit == Fit.NoBelief || judgement.StatMultiplier == 1f) return null;
         if (req.Thing.GetStatValue(parentStat) <= 0f) return null;
-        // Same shape as vanilla's quality line, "label: x105%", but built in one translatable string.
-        return "MakersAndTakers_StatExplanation".Translate(BeliefLabel(belief), OriginLabel(origin), judgement.StatMultiplier.ToStringPercent());
+        // Built like vanilla's quality line (StatPart_Quality): translated label, then ": x105%". Putting the
+        // multiplier inside the translated string lets RimWorld capitalise it to "X105%".
+        return "MakersAndTakers_StatExplanation".Translate(BeliefLabel(belief), OriginLabel(origin)) + ": x" + judgement.StatMultiplier.ToStringPercent();
     }
 
     public static string BeliefLabel(Belief belief) =>
