@@ -1,1 +1,1 @@
-0.1.2 is out. Self-made Loved colonists are now proud when the colony sells gear it made, +3 mood instead of -3. A player pointed out that craftspeople would take pride in others paying for their work, and they were right. If you set your own value for it in the mod settings, that value is kept.
+0.1.3 is out. The mod settings now use number boxes instead of sliders, so you can type the exact value you want. Bonuses and penalties are entered as a percentage. Your saved values carry over.

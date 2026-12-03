@@ -2,6 +2,15 @@
 
 <!-- Agent read route: read the newest entries; find others by searching `^## ` headings or `Post: not drafted`. -->
 
+## 2026-12-03: Number boxes in the mod settings
+
+- Kind: before-after
+- What changed: The mod settings window uses number boxes instead of sliders, so players can type an exact value. Bonuses and penalties are entered as a percentage. Released in 0.1.3.
+- Before: `f7180de:docs/images/workshop/settings.png` (sliders, default values)
+- After: `docs/images/workshop/settings.png` at `cd1ef72` (number boxes, default values), from batch `makers-preview-shots` run `20261203-203729-makers-preview-shots-s1-d334362a`
+- Asset: not built
+- Post: not drafted
+
 ## 2026-12-03: Selling our work is now a point of pride
 
 - Kind: mistake-fixed
