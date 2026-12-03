@@ -46,7 +46,7 @@ A "Gear origin" precept issue and two memes, **Self-made** and **Gleaner**, make
 24. As a player, I want an unworn item's tooltip to say how it would be judged, so that I can choose gear before equipping it.
 25. As a pawn with a loved precept, I want a mood penalty for each off-side item I wear or wield, up to five, so that wearing the wrong gear feels wrong.
 26. As a pawn with a loved precept, I want a mood bonus when everything I wear and wield fits, so that matching gear is rewarding.
-26a. As a Self-made loved colony, I want pawns upset when we sell gear we made, so that the belief treats our work as more than trade goods.
+26a. As a Self-made loved colony, I want pawns proud when outsiders pay for gear we made, so that the belief values our craft. (Changed 2026-12-03 from an upset memory, after player feedback that a colony of craftspeople would take pride in sales.)
 26b. As a Gleaner loved pawn, I want a mood boost when I strip gear from an enemy, so that taking others' gear feels earned.
 27. As a player, I want pawns to prefer apparel that fits their belief when they choose clothes, so that they don't undo my policies with their own choices.
 28. As a player, I want an apparel policy filter for colony-made gear and one for outside gear, so that I can tell Self-made pawns to wear only our gear in one click.
@@ -130,7 +130,7 @@ The cooldown stats carry no quality part in vanilla, so they are not touched. Th
 | Loved penalty | -10% |
 | Loved all-fit mood | +4 |
 | Loved off-side mood, per item | -2, up to 5 items |
-| Sold our work memory | -3 |
+| Sold our work memory | +3 |
 | Took spoils memory | +3 |
 | Apparel score offsets | to be set during building |
 

@@ -2,6 +2,12 @@
 
 <!-- Agent read route: read only the newest relevant release; locate older versions by searching `^## ` headings. -->
 
+## Unreleased
+
+### Changed
+
+- Self-made Loved colonists now take pride when the colony sells gear it made: +3 mood instead of -3. A custom value set in the mod settings is kept.
+
 ## 0.1.1 - 2026-12-03
 
 ### Added

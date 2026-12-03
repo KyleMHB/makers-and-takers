@@ -11,9 +11,9 @@
     <doNotApplyToQuestLodgers>true</doNotApplyToQuestLodgers>
     <stages>
       <li>
-        <label>colony-made gear sold</label>
-        <description>We sold gear our own hands made. It was meant for us, not to be traded.</description>
-        <baseMoodEffect>-3</baseMoodEffect>
+        <label>others paid for our work</label>
+        <description>Outsiders paid good silver for gear our own hands made. That's what our craft is worth.</description>
+        <baseMoodEffect>3</baseMoodEffect>
       </li>
     </stages>
   </ThoughtDef>

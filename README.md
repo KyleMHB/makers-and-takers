@@ -9,7 +9,7 @@ Requires Ideology and Harmony.
 - Every weapon and piece of apparel is colony-made, made outside the colony, or neutral. Neutral gear fits either belief.
 - Gear that fits a pawn's belief gets a bonus to armour, insulation, accuracy, melee damage and ranged damage. Gear that does not fit gets a penalty. Liked is +5% and -5%, Loved is +15% and -10%.
 - At the Loved level, pawns lose 2 mood per off-side item (up to 5) and gain 4 mood while everything they wear and wield fits.
-- Self-made Loved colonists dislike selling colony-made gear. Gleaner Loved pawns enjoy stripping gear from enemies. Gifts do not count as selling.
+- Self-made Loved colonists take pride when the colony sells gear it made. Gleaner Loved pawns enjoy stripping gear from enemies. Gifts do not count as selling.
 - Colonists prefer apparel that fits their belief. Apparel policies get "allow colony-made" and "allow from outside the colony" filters.
 - Every value is a mod setting. Text ships in English, Simplified Chinese and Russian.
 

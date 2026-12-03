@@ -10,7 +10,7 @@ using static MakersAndTakers.DevTests.GearKit;
 
 namespace MakersAndTakers.DevTests;
 
-// Ticket 05: the sold-our-work and took-spoils memories. Expected values are the spec defaults: -3 for Self-made loved when
+// Ticket 05: the sold-our-work and took-spoils memories. Expected values are the spec defaults: +3 for Self-made loved when
 // colony-made gear is sold, +3 for a Gleaner loved pawn who strips gear off a hostile pawn, nothing for liked levels.
 // The trade is driven through the patch's own prefix and postfix with a hand-built deal, because opening a trade window needs a
 // trader on the map; the strip runs the game's real strip job.
@@ -29,8 +29,8 @@ public sealed class EventMemoriesBatch : MakersBatch
     public override IReadOnlyList<PlannedCase> Plan => new[]
     {
         new PlannedCase(Wired, Levels.Mechanical, "both event defs and thoughts exist, each on only its loved precept, and both Harmony patches are installed"),
-        new PlannedCase(Values, Levels.Mechanical, "the thought stages carry the settings values: -3 sold our work, +3 took spoils"),
-        new PlannedCase(SoldCrafted, Levels.Mechanical, "Self-made loved: selling a crafted vest gives every holder of the precept one -3 memory"),
+        new PlannedCase(Values, Levels.Mechanical, "the thought stages carry the settings values: +3 sold our work, +3 took spoils"),
+        new PlannedCase(SoldCrafted, Levels.Mechanical, "Self-made loved: selling a crafted vest gives every holder of the precept one +3 memory"),
         new PlannedCase(SoldLoot, Levels.Mechanical, "Self-made loved: selling only loot gives nothing"),
         new PlannedCase(SoldMixed, Levels.Mechanical, "Self-made loved: a trade selling two crafted items and loot still gives one memory"),
         new PlannedCase(SoldLiked, Levels.Mechanical, "Self-made liked: selling a crafted vest gives nothing"),
@@ -144,10 +144,10 @@ public sealed class EventMemoriesBatch : MakersBatch
 
         // ---- Mood values --------------------------------------------------------------------------------------------------
         c = ctx.Begin(Values);
-        c.Expect("sold", -3f).Expect("spoils", 3f);
+        c.Expect("sold", 3f).Expect("spoils", 3f);
         float soldMood = DefDatabase<ThoughtDef>.GetNamed(sold).stages[0].baseMoodEffect, spoilsMood = DefDatabase<ThoughtDef>.GetNamed(spoils).stages[0].baseMoodEffect;
         c.Observe("sold", soldMood).Observe("spoils", spoilsMood);
-        c.Step(Near(soldMood, -3f) && Near(spoilsMood, 3f), "the stages carry -3 and +3");
+        c.Step(Near(soldMood, 3f) && Near(spoilsMood, 3f), "both stages carry +3");
         c.Conclude();
 
         // ---- Sales --------------------------------------------------------------------------------------------------------
@@ -165,7 +165,7 @@ public sealed class EventMemoriesBatch : MakersBatch
         c.Observe("memories", string.Join(",", counts));
         c.Step(counts.All(n => n == 1), "every holder of the precept has exactly one memory");
         var first = believer.needs.mood.thoughts.memories.Memories.FirstOrDefault(m => m.def.defName == sold);
-        c.Step(first != null && Near(first.MoodOffset(), -3f), "the memory is worth -3");
+        c.Step(first != null && Near(first.MoodOffset(), 3f), "the memory is worth +3");
         c.Conclude();
 
         Forget(members, sold);

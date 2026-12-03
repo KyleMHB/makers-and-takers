@@ -25,7 +25,7 @@
   </loadAfter>
   <description>Adds two Ideology memes, Self-made and Gleaner, and a Gear origin precept that decides whether your colony trusts the gear it crafted or the gear it took.
 
-Self-made pawns get better armour, insulation, accuracy and damage from weapons and apparel your colony crafted, and worse from everything else. Gleaner pawns get the reverse. At the Liked level the effect is 5%. At the Loved level it is a 15% bonus and a 10% penalty, and pawns also gain or lose mood for each item they wear or wield. Self-made colonists dislike selling gear the colony made. Gleaners enjoy stripping gear from enemies.
+Self-made pawns get better armour, insulation, accuracy and damage from weapons and apparel your colony crafted, and worse from everything else. Gleaner pawns get the reverse. At the Liked level the effect is 5%. At the Loved level it is a 15% bonus and a 10% penalty, and pawns also gain or lose mood for each item they wear or wield. Self-made colonists take pride when the colony sells gear it made. Gleaners enjoy stripping gear from enemies.
 
 Starting gear, ideoligion relics and items no recipe can make count as neutral and fit either belief. Colonists prefer apparel that fits their belief, and apparel policies can allow or forbid gear by origin. Every bonus, penalty and mood value is a mod setting.
 
