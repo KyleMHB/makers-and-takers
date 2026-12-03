@@ -6,7 +6,7 @@ Give your ideoligion an opinion about where its gear came from. Colony-made weap
 
 [h1]Description[/h1]
 
-Ideology lets a colony hold beliefs about weapons, apparel and materials, but nothing about who made them. A colony of proud smiths and a colony that lives off what it strips from raiders play the same. This mod adds a Gear origin precept and two memes, Self-made and Gleaner, so the story you tell about your colony changes how its gear performs.
+Ideology lets a colony hold beliefs about weapons, apparel and materials, but nothing about who made them. A colony of proud smiths and a colony that lives off what it strips from raiders play the same. This mod adds a Gear origin precept and two memes, Self-made and Gleaner, so who made a piece of gear changes how well it protects and shoots for your pawns.
 
 Every weapon and piece of apparel is judged as colony-made, made outside the colony, or neutral. Self-made ideoligions favour colony-made gear. Gleaner ideoligions favour gear made by anyone else: raid loot, trader stock, quest rewards and gifts. Neutral gear fits either belief.
 
