@@ -8,8 +8,8 @@
 - What changed: Self-made Loved colonists used to be upset (-3) when the colony sold gear it made. After a player pointed out that a colony of craftspeople would be proud that others pay for their work, the memory is now "others paid for our work" at +3.
 - Before: `Defs/ThoughtDefs/GearOrigin_EventThoughts.xml` at `504318a` (-3, "colony-made gear sold")
 - After: the same file, +3, "others paid for our work"
-- Asset: `docs/images/workshop/precept-self-made.png` shows the new value
-- Post: not drafted
+- Asset: `work/posts/2026-12-03-sale-pride/precept-self-made.png` (copy of `docs/images/workshop/precept-self-made.png`, shows the new value)
+- Post: posted on Discord, 2026-12-03 (`work/posts/2026-12-03-sale-pride/post.md`)
 
 ## 2026-12-03: Hand-drawn Gleaner icon
 
