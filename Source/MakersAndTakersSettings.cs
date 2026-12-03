@@ -5,7 +5,7 @@ using Verse;
 
 namespace MakersAndTakers;
 
-/// <summary>One slider: how it reads and writes the settings object, its range, and how its value is shown.</summary>
+/// <summary>One setting row: how it reads and writes the settings object, its range, and how its value is shown.</summary>
 public sealed class SettingRow
 {
     public string Key;
@@ -20,7 +20,7 @@ public sealed class SettingRow
     public string Format(float value) => Percent ? (value * 100f).ToString("0.#") + "%" : value.ToString("+0.##;-0.##;0");
 }
 
-/// <summary>Saves the values <see cref="MakersAndTakersMod.Values"/> serves, one key per slider row.</summary>
+/// <summary>Saves the values <see cref="MakersAndTakersMod.Values"/> serves, one key per setting row.</summary>
 public class MakersAndTakersSettings : ModSettings
 {
     public OriginSettings values = new OriginSettings();

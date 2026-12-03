@@ -2,6 +2,12 @@
 
 <!-- Agent read route: read only the newest relevant release; locate older versions by searching `^## ` headings. -->
 
+## Unreleased
+
+### Changed
+
+- The mod settings now use number boxes instead of sliders, so you can type an exact value. Bonus and penalty boxes take a percentage.
+
 ## 0.1.2 - 2026-12-03
 
 ### Changed

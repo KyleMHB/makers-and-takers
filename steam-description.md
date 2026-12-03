@@ -32,7 +32,7 @@ Colonists prefer apparel that fits their belief when they pick what to wear. App
 
 [h2]Settings[/h2]
 
-Options > Mod settings > Makers and Takers has a slider for every bonus, penalty and mood value, and for how strongly colonists prefer fitting apparel. Changes apply without reloading.
+Options > Mod settings > Makers and Takers has a number box for every bonus, penalty and mood value, and for how strongly colonists prefer fitting apparel. Changes apply without reloading.
 
 [img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/settings.png[/img]
 

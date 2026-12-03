@@ -9,8 +9,8 @@ using static MakersAndTakers.DevTests.GearKit;
 
 namespace MakersAndTakers.DevTests;
 
-// Ticket 07: the settings object the sliders fill. The window itself is drawn by hand; this batch sets the values the way a
-// slider does (the Row setters) and checks that stats and thoughts follow at once. It never calls Write(), so the user's
+// Ticket 07: the settings object the settings window fills. The window itself is drawn by hand; this batch sets the values the way an
+// input box does (the Row setters) and checks that stats and thoughts follow at once. It never calls Write(), so the user's
 // settings file is untouched, and it restores every value it changes.
 public sealed class SettingsBatch : MakersBatch
 {
