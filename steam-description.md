@@ -1,64 +1,61 @@
-Give your ideoligion an opinion about where its gear came from. Colony-made weapons and apparel become better than loot, or the other way round, and your pawns notice.
+Your ideoligion now cares whether your colony made its gear or took it from someone else.
 
-[b]Mod version:[/b] 0.1.0
+Ideology lets a colony hold beliefs about weapons, apparel and materials, but not about who made them, so a colony of proud smiths plays the same as one that lives off raider loot. Makers and Takers adds a Gear origin precept and two memes. Self-made pawns fight and stay warm better in gear the colony crafted. Gleaner pawns do better in gear made by anyone else: raid loot, trader stock, quest rewards and gifts.
+
+[b]Mod version:[/b] 0.1.1
 [b]Game versions:[/b] RimWorld 1.6 and 1.7
 [b]Languages:[/b] English, 简体中文 (Simplified Chinese), Русский (Russian)
 
-[h1]Description[/h1]
+[h2]Adding it to an ideoligion[/h2]
 
-Ideology lets a colony hold beliefs about weapons, apparel and materials, but nothing about who made them. A colony of proud smiths and a colony that lives off what it strips from raiders play the same. This mod adds a Gear origin precept and two memes, Self-made and Gleaner, so who made a piece of gear changes how well it protects and shoots for your pawns.
+Add a Gear origin precept in the ideoligion editor.
 
-Every weapon and piece of apparel is judged as colony-made, made outside the colony, or neutral. Self-made ideoligions favour colony-made gear. Gleaner ideoligions favour gear made by anyone else: raid loot, trader stock, quest rewards and gifts. Neutral gear fits either belief.
+[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/meme-self-made.png[/img]
+[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/precept-self-made.png[/img]
 
-[h1]Features[/h1]
+[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/meme-gleaner.png[/img]
+[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/precept-gleaner.png[/img]
 
-[list]
-[*]A Gear origin precept with Self-made and Gleaner levels, each at Liked and Loved. Liked gives fitting gear +5% and off-side gear -5%. Loved gives +15% and -10%.
-[*]The percentage scales armour, insulation, accuracy, melee damage and ranged damage, the stats item quality already scales. Each change appears in the stat breakdown with its reason.
-[*]At the Loved level, pawns lose 2 mood for each off-side item they wear or wield (up to 5 items) and gain 4 mood while everything they carry fits.
-[*]Self-made Loved colonists are upset when the colony sells gear it made. Gleaner Loved pawns feel good after stripping gear from an enemy. Gifts do not count as selling.
-[*]Colonists prefer apparel that fits their belief when they choose what to wear.
-[*]Two apparel policy filters, "allow colony-made" and "allow from outside the colony".
-[*]Unworn weapons and apparel show how they are judged in their inspect text.
-[/list]
+[h2]Colony-made, outside or neutral[/h2]
 
-[h1]How to use[/h1]
+A weapon or piece of apparel counts as colony-made when a bill at one of your benches finishes it, whoever does the work: colonists, slaves or mechanoids. The mark stays on the item, so gear you sell and buy back, or take back from raiders, is still yours. Everything else a recipe can make is from outside the colony.
 
-Open the ideoligion editor and add a Gear origin precept. The Loved levels need their meme: Self-made for Self-made Loved, Gleaner for Gleaner Loved. Each meme rules out the other side's precepts, and an ideoligion with neither precept is unaffected.
+Starting gear, relics and items no loaded recipe can make are neutral and fit either belief. Unworn gear shows how it is judged in its inspect text.
 
-Weapons and apparel are marked as colony-made when a bill at your benches finishes them, whoever does the work: colonists, slaves or mechanoids. The mark stays on the item, so gear you sell and buy back, or take back from raiders, is still colony-made.
+[h2]Better and worse gear[/h2]
 
-Starting gear, relics and any item no loaded recipe can make count as neutral and are never penalised. The "allow from outside the colony" filter skips neutral items too, so a Self-made policy does not strip them off your pawns. Only the weapon a pawn is wielding is judged, not sidearms in inventory.
+The stat change works like item quality, and it shows in the stat breakdown and in the tooltip of held weapons and worn apparel. Only the weapon a pawn is wielding counts, not sidearms in inventory.
 
-[h1]Settings[/h1]
+[h2]Choosing what to wear[/h2]
 
-The mod settings have sliders for every bonus, penalty and mood value, the two event memories and how strongly colonists prefer fitting apparel, with a reset button. Changes apply without reloading.
+Colonists prefer apparel that fits their belief when they pick what to wear. Apparel policies get two filters, "allow colony-made" and "allow from outside the colony". The outside filter ignores neutral items, so a Self-made policy that turns it off doesn't strip starting gear off your pawns.
 
-[h1]Requirements[/h1]
+[h2]Settings[/h2]
+
+Options > Mod settings > Makers and Takers has a slider for every bonus, penalty and mood value, and for how strongly colonists prefer fitting apparel. Changes apply without reloading.
+
+[h2]Requirements and compatibility[/h2]
 
 [list]
-[*]Ideology
-[*]Harmony
-[/list]
-
-[h1]Compatibility and save safety[/h1]
-
-[list]
-[*]Safe to add to an existing save. Everything your colony owns at that moment becomes neutral, so the mod does not punish gear you already have.
-[*]A mod that adds a recipe for an item, such as a persona weapon, can turn it from neutral into outside gear the next time you load.
+[*]Requires Ideology and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url].
+[*]Safe to add to an existing save. Everything your colony owns at that moment becomes neutral.
 [*]Removing the mod makes ideoligions that held its precepts log errors for the missing precept. Marks left on items are ignored.
-[*]Combat Extended is not supported. It uses its own armour and accuracy model.
+[*]A mod that adds a recipe for an item, such as a persona weapon, can turn it from neutral into outside gear the next time you load.
+[*]Not compatible with Combat Extended, which uses its own armour and accuracy model.
 [*]Not patched: stat-caching performance mods, Simple Sidearms, mods that replace apparel scoring, and autonomous fabricators outside the bill system.
-[*]Non-player factions with the precept get the stat effect and nothing more.
+[*]Non-player factions with the precept get the stat change and nothing else.
 [/list]
 
-[h1]License[/h1]
+[h2]License[/h2]
 
 Released under the GNU General Public License v3.0. Commercial use is allowed. Distributed modified versions must remain under GPLv3 with corresponding source available as the license requires.
 
-[h1]Links[/h1]
+[h2]Links[/h2]
 
 Support me on Ko-fi, or ask about my mods on Discord.
 
 [url=https://ko-fi.com/I7L525WMJ6][img]https://img.shields.io/badge/Support_me_on_Ko--fi-72a4f2?style=for-the-badge&logo=kofi&logoColor=white[/img][/url]
 [url=https://discord.gg/jSdyTbSYWQ][img]https://img.shields.io/badge/Discord-Join_the_server-5865F2?style=for-the-badge&logo=discord&logoColor=white[/img][/url]
+[url=https://github.com/KyleMHB/makers-and-takers][img]https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white[/img][/url]
+
+When you report a bug, please include your [b]Player.log[/b] file and your mod list.
