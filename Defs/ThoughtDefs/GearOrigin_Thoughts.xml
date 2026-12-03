@@ -56,17 +56,17 @@
       </li>
       <li>
         <label>colony-made gear: {0} (+2)</label>
-        <description>Hardly any of my gear came from somewhere else.</description>
+        <description>Why do I have so much home made gear on?.</description>
         <baseMoodEffect>-6</baseMoodEffect>
       </li>
       <li>
         <label>colony-made gear: {0} (+3)</label>
-        <description>I'm dressed in our own work from head to toe. Where's the luck in that?</description>
+        <description>You know why its "local"? Because no one else wants it</description>
         <baseMoodEffect>-8</baseMoodEffect>
       </li>
       <li>
         <label>colony-made gear: {0} etc</label>
-        <description>Nothing I carry came from anyone else. It's shameful.</description>
+        <description>Everything Im wearing is home-made and not in a good way</description>
         <baseMoodEffect>-10</baseMoodEffect>
       </li>
     </stages>
@@ -83,7 +83,7 @@
     <stages>
       <li>
         <label>wearing our own work</label>
-        <description>Everything I wear and carry was made by our own hands, or belongs to no one's. It feels right.</description>
+        <description>Everything I wear and carry was made by our own hands.</description>
         <baseMoodEffect>4</baseMoodEffect>
       </li>
     </stages>
@@ -94,7 +94,7 @@
     <stages>
       <li>
         <label>wearing others' work</label>
-        <description>Everything I wear and carry was made by someone else, or belongs to no one's. It feels right.</description>
+        <description>I have the best gear from the region.</description>
         <baseMoodEffect>4</baseMoodEffect>
       </li>
     </stages>
