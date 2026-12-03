@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!-- Both memes carry the same exclusion tag, so an ideoligion holds at most one. Placeholder icons are vanilla's until the mod has its own. -->
+  <!-- Both memes carry the same exclusion tag, so an ideoligion holds at most one. -->
 
   <MemeDef>
     <defName>GearOrigin_SelfMade</defName>
     <label>self-made</label>
     <description>What our own hands make is worth more than what others hand us.</description>
-    <iconPath>UI/Memes/Individualist</iconPath>
+    <iconPath>UI/Memes/MakersAndTakers/SelfMade</iconPath>
     <groupDef>Misc</groupDef>
     <impact>1</impact>
     <exclusionTags>
@@ -64,7 +64,7 @@
     <defName>GearOrigin_Gleaner</defName>
     <label>gleaner</label>
     <description>The best gear was made by someone else, and we are the ones who carry it on.</description>
-    <iconPath>UI/Memes/Raider</iconPath>
+    <iconPath>UI/Memes/MakersAndTakers/Gleaner</iconPath>
     <groupDef>Misc</groupDef>
     <impact>1</impact>
     <exclusionTags>

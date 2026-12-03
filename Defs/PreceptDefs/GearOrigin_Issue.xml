@@ -5,8 +5,7 @@
   <IssueDef>
     <defName>GearOrigin</defName>
     <label>gear origin</label>
-    <!-- Placeholder icon until the mod has its own. -->
-    <iconPath>UI/Issues/Raiding</iconPath>
+    <iconPath>UI/Issues/MakersAndTakers/GearOrigin</iconPath>
   </IssueDef>
 
 </Defs>
