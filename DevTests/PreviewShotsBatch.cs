@@ -30,6 +30,8 @@ public sealed class PreviewShotsBatch : MakersBatch
     private static IEnumerable<Wait> Shot(BatchContext ctx, string name, List<string> written)
     {
         string path = Path.Combine(TestRunner.EvidenceRoot, name + ".png");
+        // The wait below watches for the file, so a shot left by an earlier run would end it before this one is written.
+        if (File.Exists(path)) File.Delete(path);
         ScreenCapture.CaptureScreenshot(path);
         for (int i = 0; i < 150 && !(File.Exists(path) && new FileInfo(path).Length > 0); i++) yield return Wait.Frames(2);
         ctx.Setup("Screenshot: " + path);
