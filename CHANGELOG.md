@@ -1,0 +1,18 @@
+# Changelog
+
+<!-- Agent read route: read only the newest relevant release; locate older versions by searching `^## ` headings. -->
+
+## 0.1.0 - 2026-12-03
+
+First release.
+
+### Added
+
+- Added a Gear origin precept with Self-made and Gleaner levels, each at Liked and Loved, and the Self-made and Gleaner memes.
+- Added a stat bonus or penalty on armour, insulation, accuracy, melee damage and ranged damage, depending on whether an item was made by the colony, made outside it, or is neutral.
+- Added mood for Loved pawns: a penalty per off-side item and a bonus when everything fits.
+- Added a memory for Self-made Loved colonists when the colony sells gear it made, and one for Gleaner Loved pawns when they strip gear from an enemy.
+- Added an apparel preference for gear that fits a pawn's belief, and "allow colony-made" and "allow from outside the colony" apparel policy filters.
+- Added an inspect line showing how an unworn item is judged.
+- Added a mod settings window with a slider for every bonus, penalty, mood value and apparel preference.
+- Added English, Simplified Chinese and Russian text.

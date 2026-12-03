@@ -23,11 +23,11 @@
     <li>brrainz.harmony</li>
     <li>ludeon.rimworld.ideology</li>
   </loadAfter>
-  <description>Two Ideology memes about where your gear came from.
+  <description>Adds two Ideology memes, Self-made and Gleaner, and a Gear origin precept that decides whether your colony trusts the gear it crafted or the gear it took.
 
-Self-made colonies believe their own crafters' work is better: weapons and apparel the colony made get a bonus to the stats quality affects, and gear from anywhere else gets a penalty. Gleaner colonies believe the opposite and prefer loot, trade goods and quest rewards. A Gear origin precept sets how strongly the ideoligion cares, and at its strongest level pawns gain or lose mood for each item they wear or wield.
+Self-made pawns get better armour, insulation, accuracy and damage from weapons and apparel your colony crafted, and worse from everything else. Gleaner pawns get the reverse. At the Liked level the effect is 5%. At the Loved level it is a 15% bonus and a 10% penalty, and pawns also gain or lose mood for each item they wear or wield. Self-made colonists dislike selling gear the colony made. Gleaners enjoy stripping gear from enemies.
 
-Starting gear, relics and items no recipe can make fit either belief. Pawns prefer gear that fits, apparel policies can filter by who made an item, and every bonus, penalty and mood value is a mod setting.
+Starting gear, ideoligion relics and items no recipe can make count as neutral and fit either belief. Colonists prefer apparel that fits their belief, and apparel policies can allow or forbid gear by origin. Every bonus, penalty and mood value is a mod setting.
 
-Requires Ideology and Harmony.</description>
+Requires Ideology and Harmony. Safe to add to an existing save: gear you already own becomes neutral. Text is in English, Simplified Chinese and Russian.</description>
 </ModMetaData>
