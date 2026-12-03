@@ -60,5 +60,12 @@ public static class GearOriginSetup
             stat.parts ??= new List<StatPart>();
             stat.parts.Add(new StatPart_GearOrigin { parentStat = stat });
         }
+
+        var dps = DefDatabase<StatDef>.GetNamedSilentFail("MeleeWeapon_AverageDPS");
+        if (dps != null)
+        {
+            dps.parts ??= new List<StatPart>();
+            dps.parts.Add(new StatPart_GearOriginNote { parentStat = dps });
+        }
     }
 }

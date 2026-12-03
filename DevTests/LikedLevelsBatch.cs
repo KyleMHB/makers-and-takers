@@ -29,11 +29,11 @@ public sealed class LikedLevelsBatch : MakersBatch
     public override IReadOnlyList<PlannedCase> Plan => new[]
     {
         new PlannedCase(Canary, Levels.Mechanical, "the stat part is on all 11 judged stats, the origin comp is on gear defs with the right craftable flag, and the test colonist has an ideoligion"),
-        new PlannedCase(SelfMadeCrafted, Levels.Mechanical, "Self-made liked: a flak vest made through the bill product step gives x1.05 sharp armour with a Gear origin line"),
+        new PlannedCase(SelfMadeCrafted, Levels.Mechanical, "Self-made liked: a flak vest made through the bill product step gives x1.05 sharp armour with a Gear origin line and tooltip line"),
         new PlannedCase(SelfMadeLoot, Levels.Mechanical, "Self-made liked: a flak vest generated as loot gives x0.95 sharp armour with a Gear origin line"),
         new PlannedCase(Gleaner, Levels.Mechanical, "Gleaner liked reverses both: crafted x0.95, loot x1.05; switching precepts takes effect on the next read"),
         new PlannedCase(NoPrecept, Levels.Mechanical, "no Gear origin precept: crafted and loot vests are unchanged and show no Gear origin line"),
-        new PlannedCase(Weapon, Levels.Mechanical, "a wielded loot assault rifle: medium accuracy x0.95 for Self-made, x1.05 for Gleaner"),
+        new PlannedCase(Weapon, Levels.Mechanical, "a wielded loot assault rifle: medium accuracy x0.95 for Self-made, x1.05 for Gleaner; the hover tooltip gives the multiplier"),
         new PlannedCase(Uncraftable, Levels.Mechanical, "a persona weapon (no recipe) is neutral: no change and no line for either belief, where a loot longsword changes"),
         new PlannedCase(Relic, Levels.Mechanical, "a relic revolver is neutral for either belief, even when marked ours"),
         new PlannedCase(Bill, Levels.PlayerWorkflow, "a colonist crafts tribalwear from a real bill; it is marked ours and gives x1.05 sharp armour for Self-made"),
@@ -85,6 +85,9 @@ public sealed class LikedLevelsBatch : MakersBatch
                 c.Expect("ratio", 1.05f).Expect("line", "Gear origin (Self-made, colony-made): x105%");
                 c.Step(Near(m.ratio, 1.05f), "sharp armour is 5% higher");
                 c.Step(OriginLine(m.explanation) == "Gear origin (Self-made, colony-made): x105%", "the breakdown names the belief and that the vest is colony-made");
+                string vestTip = crafted.GetTooltip().text;
+                c.Observe("vest.tooltip", vestTip);
+                c.Step(vestTip.IndexOf("Gear origin (Self-made, colony-made): armor and insulation x105%", System.StringComparison.OrdinalIgnoreCase) >= 0, "the hover tooltip (Gear tab) gives the vest's multiplier");
                 c.Conclude();
             }
             Unequip(believer, crafted);
@@ -150,6 +153,9 @@ public sealed class LikedLevelsBatch : MakersBatch
             c.Step(believer.equipment.Primary == rifle, "the colonist wields the rifle");
             c.Step(Near(ws.ratio, 0.95f) && OriginLine(ws.explanation) != null, "Self-made: medium accuracy 5% lower, with a line");
             c.Step(Near(wg.ratio, 1.05f) && OriginLine(wg.explanation) != null, "Gleaner: medium accuracy 5% higher, with a line");
+            string rifleTip = rifle.GetTooltip().text;
+            c.Observe("rifle.tooltip", rifleTip);
+            c.Step(rifleTip.IndexOf("Gear origin (Gleaner, made outside the colony): accuracy and damage x105%", System.StringComparison.OrdinalIgnoreCase) >= 0, "the hover tooltip (Gear tab) gives the weapon's multiplier");
             Unequip(believer, rifle);
             c.Conclude();
 
@@ -164,6 +170,9 @@ public sealed class LikedLevelsBatch : MakersBatch
                 Equip(believer, longsword);
                 var ls = Measure(ctx, c, ideo, longsword, melee, SelfMadeLiked);
                 c.Step(Near(ls.ratio, 0.95f), "a craftable loot longsword does 5% less damage for Self-made (the rule applies to melee weapons)");
+                string dpsLine = OriginLine(Explanation(longsword, Stat("MeleeWeapon_AverageDPS")));
+                c.Observe("longsword.dpsLine", dpsLine ?? "none");
+                c.Step(string.Equals(dpsLine, "Gear origin (Self-made, made outside the colony): damage x95%, included in the damage above", System.StringComparison.OrdinalIgnoreCase), "the melee damage per second breakdown notes the multiplier");
                 Unequip(believer, longsword);
                 var persona = Loot(ctx, "MeleeWeapon_PlasmaSwordBladelink");
                 Equip(believer, persona);

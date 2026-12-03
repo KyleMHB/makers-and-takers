@@ -30,6 +30,20 @@ public partial class CompGearOrigin
         if (GearJudge.HolderOf(parent) != null) return null;
         return "MakersAndTakers_InspectOrigin".Translate(StatPart_GearOrigin.OriginLabel(Origin));
     }
+
+    // Hover tooltip, shown in the Gear tab among other places. The info card's damage per second hides the damage
+    // multiplier, so this is where the player sees the effect on held gear without digging through stat breakdowns.
+    public override string CompTipStringExtra()
+    {
+        var pawn = GearJudge.HolderOf(parent);
+        if (pawn == null) return null;
+        var judgement = GearJudge.Judge(parent, pawn, out Belief belief, out Origin origin);
+        if (judgement.Fit == Fit.NoBelief)
+            return "MakersAndTakers_InspectOrigin".Translate(StatPart_GearOrigin.OriginLabel(origin));
+        string label = "MakersAndTakers_StatExplanation".Translate(StatPart_GearOrigin.BeliefLabel(belief), StatPart_GearOrigin.OriginLabel(origin));
+        string key = parent is Apparel ? "MakersAndTakers_TipApparel" : "MakersAndTakers_TipWeapon";
+        return key.Translate(label, judgement.StatMultiplier.ToStringPercent());
+    }
 }
 
 /// <summary>Tells the origin comp which pawn is choosing, for the duration of one apparel score.</summary>

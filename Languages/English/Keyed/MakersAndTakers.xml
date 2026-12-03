@@ -11,6 +11,11 @@
 
   <!-- Inspect line on weapons and apparel nobody wears: {0} is how the item is judged. -->
   <MakersAndTakers_InspectOrigin>Gear origin: {0}</MakersAndTakers_InspectOrigin>
+  <!-- Hover tooltip on held or worn gear: {0} is the stat breakdown label above, {1} the multiplier as a percentage ("110%"). -->
+  <MakersAndTakers_TipWeapon>{0}: accuracy and damage x{1}</MakersAndTakers_TipWeapon>
+  <!-- Melee damage per second breakdown: {0} is the stat breakdown label above, {1} the multiplier ("105%"). The damage figures listed above it already include it. -->
+  <MakersAndTakers_DamageNote>{0}: damage x{1}, included in the damage above</MakersAndTakers_DamageNote>
+  <MakersAndTakers_TipApparel>{0}: armor and insulation x{1}</MakersAndTakers_TipApparel>
   <!-- Mod settings window. Percent sliders are fractions of the stat; mood sliders are mood points. -->
   <MakersAndTakers_Settings_Title>Makers and Takers</MakersAndTakers_Settings_Title>
   <MakersAndTakers_Settings_Reset>Reset to defaults</MakersAndTakers_Settings_Reset>

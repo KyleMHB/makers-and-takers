@@ -2,6 +2,13 @@
 
 <!-- Agent read route: read only the newest relevant release; locate older versions by searching `^## ` headings. -->
 
+## Unreleased
+
+### Added
+
+- Added the Gear origin multiplier to the hover tooltip of held weapons and worn apparel, such as in the Gear tab.
+- Added a Gear origin note to the melee damage per second breakdown, whose damage figures already include the multiplier.
+
 ## 0.1.0 - 2026-12-03
 
 First release.
