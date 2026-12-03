@@ -1,1 +1,1 @@
-0.1.0: First release. Adds the Gear origin precept and the Self-made and Gleaner memes, which make colony-made or outside weapons and apparel better or worse, with mood at the Loved levels, apparel preference, two apparel policy filters and a settings page.
+0.1.1: Weapon and apparel tooltips now show the Gear origin multiplier, and the melee damage breakdown notes it. Rewrote the Self-made and Gleaner mood and memory descriptions in English, Simplified Chinese and Russian. The Gleaner meme has a new hand-drawn icon.

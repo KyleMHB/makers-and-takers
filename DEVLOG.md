@@ -2,6 +2,15 @@
 
 <!-- Agent read route: read the newest entries; find others by searching `^## ` headings or `Post: not drafted`. -->
 
+## 2026-12-03: Hand-drawn Gleaner icon
+
+- Kind: before-after
+- What changed: The Gleaner meme icon is now a hand-drawn loot sack with swords, replacing the scripted draft.
+- Before: `9071a4e~1:Textures/UI/Memes/MakersAndTakers/Gleaner.png` (scripted by `scripts/draw-icons.py`, 2026-12-03)
+- After: `Textures/UI/Memes/MakersAndTakers/Gleaner.png`, committed in `9071a4e`, 2026-12-03
+- Asset: not built
+- Post: not drafted
+
 ## 2026-12-03: Own icons for the memes and the Gear origin issue
 
 - Kind: before-after

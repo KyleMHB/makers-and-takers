@@ -2,12 +2,17 @@
 
 <!-- Agent read route: read only the newest relevant release; locate older versions by searching `^## ` headings. -->
 
-## Unreleased
+## 0.1.1 - 2026-12-03
 
 ### Added
 
 - Added the Gear origin multiplier to the hover tooltip of held weapons and worn apparel, such as in the Gear tab.
 - Added a Gear origin note to the melee damage per second breakdown, whose damage figures already include the multiplier.
+
+### Changed
+
+- Rewrote the mood and memory descriptions for Self-made and Gleaner pawns, in English, Simplified Chinese and Russian.
+- Replaced the Gleaner meme icon with a hand-drawn loot sack and swords.
 
 ## 0.1.0 - 2026-12-03
 
