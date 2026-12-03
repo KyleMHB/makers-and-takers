@@ -1,7 +1,8 @@
-"""Render the Workshop page's panels: for each side, one meme panel and one Gear origin panel with Liked and Loved.
+"""Render the Workshop page's panels: for each side, one meme panel and one Gear origin panel with Liked and Loved,
+plus the Workshop preview image in the same style.
 
 Usage: python scripts/render-workshop-panels.py <RimWordFont.ttf>
-Needs Pillow and Windows' Segoe UI. Writes four PNGs to docs/images/workshop/.
+Needs Pillow and Windows' Segoe UI. Writes four PNGs to docs/images/workshop/ and About/Preview.png.
 Text mirrors the defs (Defs/MemeDefs, Defs/PreceptDefs) and the default settings in Source/Model/OriginSettings*.cs;
 re-render when either changes.
 """
@@ -136,6 +137,77 @@ def precept(side, name, levels):
     save(im, f"precept-{side}.png")
 
 
+def medallion(im, icon_path, cx, cy, r, frame):
+    """The panels' icon disc, scaled up: soft shadow, dark tinted disc, thin frame ring."""
+    w, h = im.size
+    shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).ellipse((cx - r - 6, cy - r + 10, cx + r + 6, cy + r + 26), fill=(0, 0, 0, 120))
+    im.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(18)))
+    disc = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(disc).ellipse((cx - r, cy - r, cx + r, cy + r), fill=(0, 0, 0, 85),
+                                 outline=frame + (200,), width=3)
+    im.alpha_composite(disc)
+    size = round(r * 1.55)
+    icon = Image.open(ROOT / icon_path).convert("RGBA").resize((size, size), Image.LANCZOS)
+    im.alpha_composite(icon, (cx - size // 2, cy - size // 2))
+
+
+def centred(d, cx, y, text, f, fill, shadow=0):
+    x = cx - d.textlength(text, font=f) / 2
+    if shadow:
+        d.text((x + shadow, y + shadow), text, font=f, fill=(0, 0, 0, 150))
+    d.text((x, y), text, font=f, fill=fill)
+
+
+def preview():
+    """About/Preview.png: both sides of the panels meeting in one frame, at RimWorld's 16:9 preview size."""
+    pw, ph = 1280, 720
+    sides = [("self-made", "Self-made", "SelfMade.png", "Colony-made gear", 330),
+             ("gleaner", "Gleaner", "Gleaner.png", "Outside gear", pw - 330)]
+    my = 390
+
+    # Each half lit from behind its medallion; the halves meet in a soft diagonal instead of a hard seam.
+    small = Image.new("RGB", (pw // 8, ph // 8))
+    for y in range(small.height):
+        for x in range(small.width):
+            px, py = x * 8, y * 8
+            cols = []
+            for side, *_, cx in sides:
+                light, dark = SIDES[side][:2]
+                t = min(1.0, ((px - cx) ** 2 + ((py - my) * 1.3) ** 2) ** 0.5 / 620) ** 0.8
+                cols.append([a + (b - a) * t for a, b in zip(light, dark)])
+            seam = (px - pw / 2 - (py - ph / 2) * 0.3) / 140
+            m = min(1.0, max(0.0, 0.5 + seam / 2))
+            m = m * m * (3 - 2 * m)
+            small.putpixel((x, y), tuple(round(a + (b - a) * m) for a, b in zip(*cols)))
+    im = small.resize((pw, ph), Image.BICUBIC).filter(ImageFilter.GaussianBlur(6)).convert("RGBA")
+    d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, pw - 1, ph - 1), outline=(12, 12, 14), width=6)
+    d.rectangle((12, 12, pw - 13, ph - 13), outline=(150, 150, 156), width=2)
+
+    # Largest size that fits inside the frame with a margin.
+    size = 120
+    while d.textlength("MAKERS AND TAKERS", font=ImageFont.truetype(TITLE_FONT, size)) > pw - 140:
+        size -= 2
+    centred(d, pw / 2, 44, "MAKERS AND TAKERS", ImageFont.truetype(TITLE_FONT, size), TEXT, shadow=5)
+    centred(d, pw / 2, 60 + size, "I D E O L O G I E S", font(34, "semibold"), (226, 220, 210))
+
+    for side, name, icon, gear, cx in sides:
+        frame, accent = SIDES[side][3], SIDES[side][2]
+        medallion(im, f"Textures/UI/Memes/MakersAndTakers/{icon}", cx, my, 138, frame)
+        d = ImageDraw.Draw(im)
+        centred(d, cx, my + 160, name.upper(), ImageFont.truetype(TITLE_FONT, 56), TEXT, shadow=4)
+        label_font, value_font = font(30, "semibold"), font(30, "bold")
+        text, value = gear + "  ", "×115%"
+        x = cx - (d.textlength(text, font=label_font) + d.textlength(value, font=value_font)) / 2
+        d.text((x, my + 236), text, font=label_font, fill=accent)
+        d.text((x + d.textlength(text, font=label_font), my + 236), value, font=value_font, fill=GOOD)
+
+    path = ROOT / "About" / "Preview.png"
+    im.convert("RGB").save(path, optimize=True)
+    print(path)
+
+
 meme("self-made", "Self-made", "SelfMade.png",
      ["What our own hands make", "is worth more than what", "others hand us."], "Gleaner")
 meme("gleaner", "Gleaner", "Gleaner.png",
@@ -157,3 +229,4 @@ precept("gleaner", "Gleaner", [
      [("All gear fits", "+4", True), ("Per colony-made item", "−2 (max −10)", False),
       ("Took an enemy's gear", "+3", True)]),
 ])
+preview()
