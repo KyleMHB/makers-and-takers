@@ -2,6 +2,15 @@
 
 <!-- Agent read route: read the newest entries; find others by searching `^## ` headings or `Post: not drafted`. -->
 
+## 2026-12-03: Own icons for the memes and the Gear origin issue
+
+- Kind: before-after
+- What changed: The Self-made and Gleaner memes and the Gear origin issue have their own icons in place of borrowed vanilla ones: a hammer on an anvil, a loot sack holding a sword and helmet, and a tunic with a sword. The Workshop has an interim preview built from the two meme icons.
+- Before: vanilla `UI/Memes/Individualist`, `UI/Memes/Raider` and `UI/Issues/Raiding` (`4fc178b:Defs/MemeDefs/GearOrigin_Memes.xml`, `4fc178b:Defs/PreceptDefs/GearOrigin_Issue.xml`)
+- After: `Textures/UI/Memes/MakersAndTakers/SelfMade.png`, `Gleaner.png`, `Textures/UI/Issues/MakersAndTakers/GearOrigin.png` and `About/Preview.png`, 2026-12-03
+- Asset: contact sheet `C:\Users\Kyle\AppData\Local\Temp\claude\0af14ed274225d9d\5c1bcf44-bd10-4569-a313-23850dd9a3d3\scratchpad\art\contact-sheet-icons.png` (temporary folder; rebuild with the `contact-sheet` skill if it is gone)
+- Post: not drafted
+
 ## 2026-12-02: Gear origin works in game
 
 - Kind: milestone
