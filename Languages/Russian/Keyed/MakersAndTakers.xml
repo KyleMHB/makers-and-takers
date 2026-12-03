@@ -29,4 +29,7 @@
 	<MakersAndTakers_Setting_likedApparelScore_Desc>Очки, добавляемые одежде, подходящей убеждению, когда колонисты выбирают, что надеть, для тех, кому это нравится.</MakersAndTakers_Setting_likedApparelScore_Desc>
 	<MakersAndTakers_Setting_lovedApparelScore>Предпочтение одежды при «обожание»</MakersAndTakers_Setting_lovedApparelScore>
 	<MakersAndTakers_Setting_lovedApparelScore_Desc>Очки, добавляемые одежде, подходящей убеждению, когда колонисты выбирают, что надеть, для тех, кто это обожает.</MakersAndTakers_Setting_lovedApparelScore_Desc>
+	<MakersAndTakers_TipWeapon>{0}: точность и урон x{1}</MakersAndTakers_TipWeapon>
+	<MakersAndTakers_DamageNote>{0}: урон x{1}, уже учтён в уроне выше</MakersAndTakers_DamageNote>
+	<MakersAndTakers_TipApparel>{0}: броня и утепление x{1}</MakersAndTakers_TipApparel>
 </LanguageData>

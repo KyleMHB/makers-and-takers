@@ -15,13 +15,13 @@
 	<GearOrigin_Gleaner_OffSide.stages.1.label>снаряжение сделано в колонии: {0} (+1)</GearOrigin_Gleaner_OffSide.stages.1.label>
 	<GearOrigin_Gleaner_OffSide.stages.1.description>Слишком многое из того, что я ношу, сделано нашими руками.</GearOrigin_Gleaner_OffSide.stages.1.description>
 	<GearOrigin_Gleaner_OffSide.stages.2.label>снаряжение сделано в колонии: {0} (+2)</GearOrigin_Gleaner_OffSide.stages.2.label>
-	<GearOrigin_Gleaner_OffSide.stages.2.description>Почти ничего из моего снаряжения не пришло со стороны.</GearOrigin_Gleaner_OffSide.stages.2.description>
+	<GearOrigin_Gleaner_OffSide.stages.2.description>Почему на мне столько самодельного снаряжения?</GearOrigin_Gleaner_OffSide.stages.2.description>
 	<GearOrigin_Gleaner_OffSide.stages.3.label>снаряжение сделано в колонии: {0} (+3)</GearOrigin_Gleaner_OffSide.stages.3.label>
-	<GearOrigin_Gleaner_OffSide.stages.3.description>Я одет в нашу собственную работу с головы до ног. Где тут удача?</GearOrigin_Gleaner_OffSide.stages.3.description>
+	<GearOrigin_Gleaner_OffSide.stages.3.description>Знаешь, почему оно «местное»? Потому что больше оно никому не нужно.</GearOrigin_Gleaner_OffSide.stages.3.description>
 	<GearOrigin_Gleaner_OffSide.stages.4.label>снаряжение сделано в колонии: {0} и др.</GearOrigin_Gleaner_OffSide.stages.4.label>
-	<GearOrigin_Gleaner_OffSide.stages.4.description>Ничто из того, что я ношу, не пришло от других. Это позор.</GearOrigin_Gleaner_OffSide.stages.4.description>
+	<GearOrigin_Gleaner_OffSide.stages.4.description>Всё, что на мне надето, самодельное, и не в хорошем смысле.</GearOrigin_Gleaner_OffSide.stages.4.description>
 	<GearOrigin_SelfMade_AllFit.stages.0.label>ношу нашу работу</GearOrigin_SelfMade_AllFit.stages.0.label>
-	<GearOrigin_SelfMade_AllFit.stages.0.description>Всё, что я ношу и держу в руках, сделано нашими руками или ничьё вовсе. Это правильно.</GearOrigin_SelfMade_AllFit.stages.0.description>
+	<GearOrigin_SelfMade_AllFit.stages.0.description>Всё, что я ношу и держу в руках, сделано нашими руками.</GearOrigin_SelfMade_AllFit.stages.0.description>
 	<GearOrigin_Gleaner_AllFit.stages.0.label>ношу чужую работу</GearOrigin_Gleaner_AllFit.stages.0.label>
-	<GearOrigin_Gleaner_AllFit.stages.0.description>Всё, что я ношу и держу в руках, сделано кем-то другим или ничьё вовсе. Это правильно.</GearOrigin_Gleaner_AllFit.stages.0.description>
+	<GearOrigin_Gleaner_AllFit.stages.0.description>У меня лучшее снаряжение в округе.</GearOrigin_Gleaner_AllFit.stages.0.description>
 </LanguageData>

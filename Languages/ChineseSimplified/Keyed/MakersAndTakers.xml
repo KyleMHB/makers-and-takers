@@ -29,4 +29,7 @@
 	<MakersAndTakers_Setting_likedApparelScore_Desc>殖民者选择穿着时，为符合信仰的服装增加的评分，适用于喜爱该信仰的人。</MakersAndTakers_Setting_likedApparelScore_Desc>
 	<MakersAndTakers_Setting_lovedApparelScore>热爱的服装偏好</MakersAndTakers_Setting_lovedApparelScore>
 	<MakersAndTakers_Setting_lovedApparelScore_Desc>殖民者选择穿着时，为符合信仰的服装增加的评分，适用于热爱该信仰的人。</MakersAndTakers_Setting_lovedApparelScore_Desc>
+	<MakersAndTakers_TipWeapon>{0}：精度和伤害 x{1}</MakersAndTakers_TipWeapon>
+	<MakersAndTakers_DamageNote>{0}：伤害 x{1}，已计入上方伤害</MakersAndTakers_DamageNote>
+	<MakersAndTakers_TipApparel>{0}：护甲和隔热 x{1}</MakersAndTakers_TipApparel>
 </LanguageData>

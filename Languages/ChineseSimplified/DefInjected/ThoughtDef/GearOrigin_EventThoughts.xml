@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<GearOrigin_KnowSoldOurWork.stages.0.label>卖掉了殖民地制造的装备</GearOrigin_KnowSoldOurWork.stages.0.label>
-	<GearOrigin_KnowSoldOurWork.stages.0.description>我们卖掉了亲手制造的装备。它是用来使用的，不是用来转手的。</GearOrigin_KnowSoldOurWork.stages.0.description>
+	<GearOrigin_KnowSoldOurWork.stages.0.description>我们卖掉了亲手制造的装备。它是为我们自己做的，不是拿来交易的。</GearOrigin_KnowSoldOurWork.stages.0.description>
 	<GearOrigin_TookSpoils.stages.0.label>拿走了敌人的装备</GearOrigin_TookSpoils.stages.0.label>
-	<GearOrigin_TookSpoils.stages.0.description>我从敌人身上剥下了好装备。别人的手艺现在归我用了。</GearOrigin_TookSpoils.stages.0.description>
+	<GearOrigin_TookSpoils.stages.0.description>还有什么比白拿的东西更好？从敌人身上抢来的东西。</GearOrigin_TookSpoils.stages.0.description>
 </LanguageData>

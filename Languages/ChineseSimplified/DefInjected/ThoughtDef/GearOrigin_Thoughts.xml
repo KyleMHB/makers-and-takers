@@ -15,13 +15,13 @@
 	<GearOrigin_Gleaner_OffSide.stages.1.label>殖民地制造的装备：{0}（+1）</GearOrigin_Gleaner_OffSide.stages.1.label>
 	<GearOrigin_Gleaner_OffSide.stages.1.description>我身上太多东西是我们自己亲手做的。</GearOrigin_Gleaner_OffSide.stages.1.description>
 	<GearOrigin_Gleaner_OffSide.stages.2.label>殖民地制造的装备：{0}（+2）</GearOrigin_Gleaner_OffSide.stages.2.label>
-	<GearOrigin_Gleaner_OffSide.stages.2.description>我的装备几乎没有一件来自别处。</GearOrigin_Gleaner_OffSide.stages.2.description>
+	<GearOrigin_Gleaner_OffSide.stages.2.description>我身上怎么这么多自家做的装备？</GearOrigin_Gleaner_OffSide.stages.2.description>
 	<GearOrigin_Gleaner_OffSide.stages.3.label>殖民地制造的装备：{0}（+3）</GearOrigin_Gleaner_OffSide.stages.3.label>
-	<GearOrigin_Gleaner_OffSide.stages.3.description>我从头到脚都是自己人的作品。这里面哪有运气可言？</GearOrigin_Gleaner_OffSide.stages.3.description>
+	<GearOrigin_Gleaner_OffSide.stages.3.description>知道为什么叫“本地货”吗？因为没别人要。</GearOrigin_Gleaner_OffSide.stages.3.description>
 	<GearOrigin_Gleaner_OffSide.stages.4.label>殖民地制造的装备：{0} 等</GearOrigin_Gleaner_OffSide.stages.4.label>
-	<GearOrigin_Gleaner_OffSide.stages.4.description>我身上没有一样东西来自别人。真丢人。</GearOrigin_Gleaner_OffSide.stages.4.description>
+	<GearOrigin_Gleaner_OffSide.stages.4.description>我身上穿的全是自家做的，而且不是什么好事。</GearOrigin_Gleaner_OffSide.stages.4.description>
 	<GearOrigin_SelfMade_AllFit.stages.0.label>穿戴自己人的作品</GearOrigin_SelfMade_AllFit.stages.0.label>
-	<GearOrigin_SelfMade_AllFit.stages.0.description>我穿戴和手持的一切都是我们亲手做的，或者不属于任何人。这感觉很对。</GearOrigin_SelfMade_AllFit.stages.0.description>
+	<GearOrigin_SelfMade_AllFit.stages.0.description>我穿戴和手持的一切都是我们亲手做的。</GearOrigin_SelfMade_AllFit.stages.0.description>
 	<GearOrigin_Gleaner_AllFit.stages.0.label>穿戴他人的作品</GearOrigin_Gleaner_AllFit.stages.0.label>
-	<GearOrigin_Gleaner_AllFit.stages.0.description>我穿戴和手持的一切都是别人做的，或者不属于任何人。这感觉很对。</GearOrigin_Gleaner_AllFit.stages.0.description>
+	<GearOrigin_Gleaner_AllFit.stages.0.description>我的装备是这一带最好的。</GearOrigin_Gleaner_AllFit.stages.0.description>
 </LanguageData>
