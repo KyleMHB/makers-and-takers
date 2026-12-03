@@ -12,7 +12,7 @@
     <stages>
       <li>
         <label>colony-made gear sold</label>
-        <description>We sold gear our own hands made, it was meant for us not to be traded.</description>
+        <description>We sold gear our own hands made. It was meant for us, not to be traded.</description>
         <baseMoodEffect>-3</baseMoodEffect>
       </li>
     </stages>

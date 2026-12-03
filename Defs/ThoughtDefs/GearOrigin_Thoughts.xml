@@ -56,17 +56,17 @@
       </li>
       <li>
         <label>colony-made gear: {0} (+2)</label>
-        <description>Why do I have so much home made gear on?.</description>
+        <description>Why do I have so much home-made gear on?</description>
         <baseMoodEffect>-6</baseMoodEffect>
       </li>
       <li>
         <label>colony-made gear: {0} (+3)</label>
-        <description>You know why its "local"? Because no one else wants it</description>
+        <description>You know why it's "local"? Because no one else wants it.</description>
         <baseMoodEffect>-8</baseMoodEffect>
       </li>
       <li>
         <label>colony-made gear: {0} etc</label>
-        <description>Everything Im wearing is home-made and not in a good way</description>
+        <description>Everything I'm wearing is home-made, and not in a good way.</description>
         <baseMoodEffect>-10</baseMoodEffect>
       </li>
     </stages>
