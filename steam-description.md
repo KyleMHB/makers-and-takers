@@ -2,7 +2,7 @@ Your ideoligion now cares whether your colony made its gear or took it from some
 
 Ideology lets a colony hold beliefs about weapons, apparel and materials, but not about who made them, so a colony of proud smiths plays the same as one that lives off raider loot. Makers and Takers adds a Gear origin precept and two memes. Self-made pawns fight and stay warm better in gear the colony crafted. Gleaner pawns do better in gear made by anyone else: raid loot, trader stock, quest rewards and gifts.
 
-[b]Mod version:[/b] 0.1.1
+[b]Mod version:[/b] 0.1.2
 [b]Game versions:[/b] RimWorld 1.6 and 1.7
 [b]Languages:[/b] English, 简体中文 (Simplified Chinese), Русский (Russian)
 

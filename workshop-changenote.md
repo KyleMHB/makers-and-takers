@@ -1,1 +1,1 @@
-0.1.1: Weapon and apparel tooltips now show the Gear origin multiplier, and the melee damage breakdown notes it. Rewrote the Self-made and Gleaner mood and memory descriptions in English, Simplified Chinese and Russian. The Gleaner meme has a new hand-drawn icon.
+0.1.2: Self-made Loved colonists now take pride when the colony sells gear it made: +3 mood instead of -3. A value you set yourself in the mod settings is kept.
