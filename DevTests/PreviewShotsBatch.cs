@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using MakersAndTakers.Model;
 using RimWorld;
 using RimWorldDevTests;
 using UnityEngine;
@@ -14,7 +15,7 @@ namespace MakersAndTakers.DevTests;
 // icons can be checked. Screenshots go to the run's evidence folder. Outside run-all; restores the ideoligion's memes.
 public sealed class PreviewShotsBatch : MakersBatch
 {
-    private const string Card = "makers.preview.info-card", Ideos = "makers.preview.ideo-screen";
+    private const string Card = "makers.preview.info-card", Ideos = "makers.preview.ideo-screen", Settings = "makers.preview.settings";
     public override string Id => "makers-preview-shots";
     public override bool InRunAll => false;
     public override int SegmentCount => 1;
@@ -23,6 +24,7 @@ public sealed class PreviewShotsBatch : MakersBatch
     {
         new PlannedCase(Card, Levels.Evidence, "the crafted vest's info card is captured without a belief and under Self-made loved"),
         new PlannedCase(Ideos, Levels.Evidence, "the Ideoligion screen is captured under Self-made and under Gleaner"),
+        new PlannedCase(Settings, Levels.Evidence, "the mod settings window is captured at its default values"),
     };
 
     private static IEnumerable<Wait> Shot(BatchContext ctx, string name, List<string> written)
@@ -88,6 +90,31 @@ public sealed class PreviewShotsBatch : MakersBatch
             foreach (var w in Shot(ctx, "ideo-gleaner", written)) yield return w;
             Find.MainTabsRoot.EscapeCurrentTab(false);
             c.Step(written.Count == 4, "both Ideoligion screen screenshots were written");
+            c.Conclude();
+
+            // The Workshop page shows the window as a player first sees it, so the shot uses the defaults.
+            c = ctx.Begin(Settings);
+            var values = MakersAndTakersMod.Values;
+            var savedValues = MakersAndTakersSettings.Rows.ToDictionary(r => r.Key, r => r.Get(values));
+            var defaults = new OriginSettings();
+            try
+            {
+                foreach (var row in MakersAndTakersSettings.Rows) row.Set(values, row.Get(defaults));
+                var dialog = new Dialog_ModSettings(LoadedModManager.GetMod<MakersAndTakersMod>());
+                Find.WindowStack.Add(dialog);
+                yield return Wait.Frames(20);
+                // Window rect in screen pixels, for cropping the shot to the window.
+                var rect = dialog.windowRect;
+                float scale = Prefs.UIScale;
+                c.Observe("windowRectPx", $"{rect.x * scale:0},{rect.y * scale:0},{rect.width * scale:0},{rect.height * scale:0}");
+                foreach (var w in Shot(ctx, "settings-window", written)) yield return w;
+                dialog.Close(false);
+            }
+            finally
+            {
+                foreach (var row in MakersAndTakersSettings.Rows) row.Set(values, savedValues[row.Key]);
+            }
+            c.Step(written.Count == 5, "the settings window screenshot was written");
             c.Conclude();
         }
         finally
