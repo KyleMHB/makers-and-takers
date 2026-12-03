@@ -183,5 +183,5 @@ if __name__ == '__main__':
         MASTERS.mkdir(parents=True, exist_ok=True)
     ui = Path(__file__).resolve().parent.parent / 'Textures' / 'UI'
     self_made(ui / 'Memes' / 'MakersAndTakers' / 'SelfMade.png')
-    gleaner(ui / 'Memes' / 'MakersAndTakers' / 'Gleaner.png')
+    # Gleaner.png is the author's hand-drawn sack and swords (2026-12-03); gleaner() is the superseded draft.
     gear_origin(ui / 'Issues' / 'MakersAndTakers' / 'GearOrigin.png')
