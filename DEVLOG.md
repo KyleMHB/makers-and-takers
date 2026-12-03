@@ -15,8 +15,8 @@
 
 - Kind: milestone
 - What changed: Colony-made and outside gear now play differently. Self-made and Gleaner colonies get better or worse armour, insulation, accuracy and damage depending on who made each item, with mood for the loved levels, apparel preferences and policy filters.
-- Asset: not built
-- Post: not drafted
+- Asset: `work/posts/2026-12-03-gear-origin-works/before-after.png` (copy of `About/Preview.png`, in-game captures from run 20261203-081323-makers-preview-shots-s1-bf0de351)
+- Post: drafted (`work/posts/2026-12-03-gear-origin-works/post.md`)
 
 ## 2026-12-02: Makers and Takers is designed
 
