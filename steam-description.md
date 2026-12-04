@@ -10,11 +10,11 @@ Ideology lets a colony hold beliefs about weapons, apparel and materials, but no
 
 Add a Gear origin precept in the ideoligion editor.
 
-[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/meme-self-made.png[/img]
-[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/precept-self-made.png[/img]
+[img]https://raw.githubusercontent.com/kylosu/makers-and-takers/main/docs/images/workshop/meme-self-made.png[/img]
+[img]https://raw.githubusercontent.com/kylosu/makers-and-takers/main/docs/images/workshop/precept-self-made.png[/img]
 
-[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/meme-gleaner.png[/img]
-[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/precept-gleaner.png[/img]
+[img]https://raw.githubusercontent.com/kylosu/makers-and-takers/main/docs/images/workshop/meme-gleaner.png[/img]
+[img]https://raw.githubusercontent.com/kylosu/makers-and-takers/main/docs/images/workshop/precept-gleaner.png[/img]
 
 [h2]Colony-made, outside or neutral[/h2]
 
@@ -34,7 +34,7 @@ Colonists prefer apparel that fits their belief when they pick what to wear. App
 
 Options > Mod settings > Makers and Takers has a number box for every bonus, penalty and mood value, and for how strongly colonists prefer fitting apparel. Changes apply without reloading.
 
-[img]https://raw.githubusercontent.com/KyleMHB/makers-and-takers/main/docs/images/workshop/settings.png[/img]
+[img]https://raw.githubusercontent.com/kylosu/makers-and-takers/main/docs/images/workshop/settings.png[/img]
 
 [h2]Requirements and compatibility[/h2]
 
@@ -58,6 +58,6 @@ Support me on Ko-fi, or ask about my mods on Discord.
 
 [url=https://ko-fi.com/I7L525WMJ6][img]https://img.shields.io/badge/Support_me_on_Ko--fi-72a4f2?style=for-the-badge&logo=kofi&logoColor=white[/img][/url]
 [url=https://discord.gg/jSdyTbSYWQ][img]https://img.shields.io/badge/Discord-Join_the_server-5865F2?style=for-the-badge&logo=discord&logoColor=white[/img][/url]
-[url=https://github.com/KyleMHB/makers-and-takers][img]https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white[/img][/url]
+[url=https://github.com/kylosu/makers-and-takers][img]https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white[/img][/url]
 
 When you report a bug, please include your [b]Player.log[/b] file and your mod list.
